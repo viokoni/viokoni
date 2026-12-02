@@ -1,6 +1,6 @@
 # Translations: fr
 
-All texts of the app with their translation, by part of the app — 1000 of 1000 translated.
+All texts of the app with their translation, by part of the app — 1005 of 1005 translated.
 
 To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/new?template=translation.yml) or edit [`fr.json`](fr.json) — this table is generated from it. Fixed terms: [glossary](../glossary.md).
 
@@ -11,12 +11,12 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 - [Welcome and setup](#welcome-and-setup) (56)
 - [Home](#home) (14)
 - [Live TV and TV guide](#live-tv-and-tv-guide) (30)
-- [Player](#player) (44)
+- [Player](#player) (45)
 - [Catch-up](#catch-up) (38)
-- [Movies and series](#movies-and-series) (149)
+- [Movies and series](#movies-and-series) (150)
 - [Search](#search) (14)
 - [Matching with TMDB](#matching-with-tmdb) (104)
-- [Settings: sources](#settings-sources) (89)
+- [Settings: sources](#settings-sources) (92)
 - [Settings: playback and subtitles](#settings-playback-and-subtitles) (26)
 - [Settings: categories and PIN](#settings-categories-and-pin) (57)
 - [Settings: TMDB, Simkl and MDBList](#settings-tmdb-simkl-and-mdblist) (89)
@@ -172,6 +172,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Pause | Pause |
 | Picture Format | Format d'image |
 | Play with ‹1› | Lire avec ‹1› |
+| Play/Pause | Lecture/Pause |
 | Playback Speed | Vitesse de lecture |
 | Player | Lecteur |
 | Previous Channel | Chaîne précédente |
@@ -257,6 +258,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Canceled | Annulée |
 | Cast | Distribution |
 | Checking your sources… | Vérification de vos sources… |
+| Clear Image Cache | Vider le cache d'images |
 | Close Filter | Fermer le filtre |
 | Collection | Collection |
 | Coming soon | Bientôt disponible |
@@ -519,6 +521,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 |---|---|
 | ‹1› fell from ‹2› to ‹3› on ‹4›. The provider may be rebuilding this section. | ‹1› est passé de ‹2› à ‹3› le ‹4›. Le fournisseur reconstruit peut-être cette section. |
 | ‹1› in ‹2› s | ‹1› en ‹2› s |
+| ‹1› Showing the catalog saved on this device until the provider answers again. | ‹1› Le catalogue enregistré sur cet appareil est affiché jusqu'à ce que le fournisseur réponde à nouveau. |
 | ‹1› channels | ‹1› chaînes |
 | ‹1› channels · ‹2› movies · ‹3› series | ‹1› chaînes · ‹2› films · ‹3› séries |
 | ‹1› of ‹2› | ‹1› sur ‹2› |
@@ -553,6 +556,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | No playlist URL is stored. | Aucune URL de playlist n'est enregistrée. |
 | Not set · from the playlist, if it names one | Non défini · depuis la playlist, si elle en indique un |
 | Not signed in. | Non connecté. |
+| Offline | Hors ligne |
 | Password | Mot de passe |
 | Playlist URLs | URL de la playlist |
 | Please enter a valid server URL, e.g. http://example.com:8080 | Saisissez une URL de serveur valide, par ex. http://example.com:8080 |
@@ -580,6 +584,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | The credentials could not be stored on this Apple TV. | Les identifiants n'ont pas pu être enregistrés sur cette Apple TV. |
 | The playlist contains no channels. | La playlist ne contient aucune chaîne. |
 | The playlist could not be loaded. | La playlist n'a pas pu être chargée. |
+| The provider does not answer right now. | Le fournisseur ne répond pas pour le moment. |
 | The recommendation follows the first full download, which starts after signing in. | La recommandation suit le premier téléchargement complet, qui démarre après la connexion. |
 | The server could not be reached. | Le serveur est inaccessible. |
 | The server could not be reached. Check the URL and your network connection. | Le serveur est inaccessible. Vérifiez l'URL et votre connexion réseau. |
@@ -938,7 +943,6 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Channels hidden in the TV guide show up here. | Les chaînes masquées dans le guide TV apparaissent ici. |
 | Check and Save | Vérifier et enregistrer |
 | Clear | Effacer |
-| Clear Image Cache | Vider le cache d'images |
 | Clear Recently Watched Channels | Effacer les chaînes vues récemment |
 | Clear the recently watched channels? | Effacer les chaînes vues récemment ? |
 | Compact | Compact |
@@ -1093,4 +1097,5 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | What's New | Nouveautés |
 | With subtitles off, only subtitles the file marks as forced are shown. | Sous-titres désactivés, seuls les sous-titres marqués comme forcés dans le fichier s'affichent. |
 | Without a match: ‹1› | Sans correspondance : ‹1› |
+| Xtream Codes · Offline | Xtream Codes · Hors ligne |
 | Your library on all your Apple devices. | Votre médiathèque sur tous vos appareils Apple. |

@@ -15,6 +15,7 @@ body:
         - German (de)
         - French (fr)
         - Spanish (es)
+        - Italian (it)
         - Other (name it below)
     validations:
       required: true

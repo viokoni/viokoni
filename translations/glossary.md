@@ -170,3 +170,56 @@ Spanish as used in Spain (`es`); a Latin American variant (`es-419`: *en vivo*, 
 | Edit Info | Editar información | |
 | More Like This | Similares | |
 | Coming soon | Próximamente | |
+
+## Italian (it)
+
+Address: informal **tu** (as Apple does in Italian), sentence case for titles and buttons. Quotes as «…» or “…” (we use “…”).
+
+| English | Italiano | Not |
+|---|---|---|
+| Channel | Canale | |
+| All Channels | Tutti i canali | |
+| Episode | Episodio | Puntata |
+| Season | Stagione | |
+| Series | Serie | |
+| Film / Movie | Film | Pellicola |
+| Watchlist | La mia lista | Watchlist |
+| Continue Watching | Continua a guardare | |
+| Recently Watched | Visti di recente | |
+| Up Next | A seguire (TV) / Prossimo episodio (serie) | |
+| Library | Libreria | Biblioteca |
+| Source | Sorgente (playlist/account) | Codice sorgente |
+| Playlist | Playlist | Scaletta |
+| Provider | Provider | Fornitore |
+| TV Guide | Guida TV | EPG (except in technical texts) |
+| Live TV | TV in diretta | Live TV |
+| Catch-up | Replay | Recupero |
+| Start Over | Dall'inizio | Ricomincia |
+| Back to Live | Torna alla diretta | |
+| Play | Riproduci (button) | Gioca |
+| Resume | Riprendi | |
+| Watched / Unwatched | Visto / Non visto | |
+| Favorites | Preferiti | |
+| Settings | Impostazioni | Configurazione |
+| Playback | Riproduzione | |
+| Player | Player | Lettore |
+| Buffer | Buffer | Memoria tampone |
+| Stream | Stream | Flusso (except in technical texts) |
+| Subtitles | Sottotitoli | |
+| Audio (track) | Audio / Traccia audio | Suono |
+| Picture Format | Formato immagine | |
+| Zapping / switch channels | Zapping / cambiare canale | |
+| Match (with TMDB) | Abbinare / Abbinamento | Match, Corrispondenza |
+| Sync (Simkl, iCloud) | Sincronizzare / Sincronizzazione | |
+| Hidden / Hide | Nascosto / Nascondere | |
+| Version (of a title) | Versione | |
+| Key (API key) | Chiave / Chiave API | |
+| Backup | Backup | |
+| Credentials / Sign-in | Credenziali / Accesso | |
+| Save | Salva | |
+| Select (remote button) | Seleziona | OK |
+| Long press / Hold Select | tieni premuto / tieni premuto Seleziona | |
+| Home | Home | |
+| Edit Info | Modifica info | |
+| More Like This | Simili | |
+| Coming soon | Prossimamente | |

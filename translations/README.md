@@ -2,7 +2,7 @@
 
 The app's English texts and their translations. Anyone can suggest a better wording or a new language.
 
-**Just reading?** [`languages/de.md`](languages/de.md) (German), [`languages/fr.md`](languages/fr.md) (French) and [`languages/es.md`](languages/es.md) (Spanish) show all texts as a table, grouped by part of the app. The [glossary](glossary.md) lists the fixed terms.
+**Just reading?** [`languages/de.md`](languages/de.md) (German), [`languages/fr.md`](languages/fr.md) (French), [`languages/es.md`](languages/es.md) (Spanish) and [`languages/it.md`](languages/it.md) (Italian) show all texts as a table, grouped by part of the app. The [glossary](glossary.md) lists the fixed terms.
 
 ## Found a bad translation?
 
@@ -10,7 +10,7 @@ The app's English texts and their translations. Anyone can suggest a better word
 
 ## Want to fix it yourself?
 
-1. Open the file of your language in [`languages/`](languages), e.g. [`languages/de.json`](languages/de.json), [`languages/fr.json`](languages/fr.json) or [`languages/es.json`](languages/es.json).
+1. Open the file of your language in [`languages/`](languages), e.g. [`languages/de.json`](languages/de.json), [`languages/fr.json`](languages/fr.json), [`languages/es.json`](languages/es.json) or [`languages/it.json`](languages/it.json).
 2. Each line is `"English text" : "translation"`. Change only the right-hand side. An empty `""` means "not translated yet" (the app then shows English).
 3. Open a pull request.
 
@@ -39,6 +39,10 @@ Une traduction maladroite ? Signalez-la par une [issue](https://github.com/vioko
 ## Español
 
 ¿Una traducción poco acertada? Avísanos con una [issue](https://github.com/viokoni/viokoni/issues/new?template=translation.yml), a ser posible con una captura de pantalla y el lugar de la app. Todos los textos se pueden leer en [`languages/es.md`](languages/es.md) y los términos fijos en el [glosario](glossary.md). Para corregirlo tú: [`languages/es.json`](languages/es.json) mediante pull request; cambia solo la parte derecha y conserva marcadores como `%@` y `%lld`.
+
+## Italiano
+
+Una traduzione poco riuscita? Segnalala con una [issue](https://github.com/viokoni/viokoni/issues/new?template=translation.yml), meglio se con uno screenshot e il punto dell'app. Tutti i testi si leggono in [`languages/it.md`](languages/it.md), i termini fissi nel [glossario](glossary.md). Per correggere tu stesso: [`languages/it.json`](languages/it.json) tramite pull request; cambia solo la parte destra e mantieni i segnaposto come `%@` e `%lld`.
 
 ## Deutsch
 
