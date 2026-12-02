@@ -17,6 +17,7 @@ body:
         - Spanish (es)
         - Italian (it)
         - Portuguese, Brazil (pt-BR)
+        - Dutch (nl)
         - Other (name it below)
     validations:
       required: true

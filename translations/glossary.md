@@ -276,3 +276,56 @@ Address: **você** (as Apple does in Brazilian Portuguese), sentence case for ti
 | Edit Info | Editar informações | |
 | More Like This | Semelhantes | |
 | Coming soon | Em breve | |
+
+## Dutch (nl)
+
+Address: informal **je** (as Apple does in Dutch), sentence case for titles and buttons. Quotes as ‘…’ or “…” (we use “…”). Compounds as one word or with a hyphen, as in Dutch spelling (*tv-gids*, *live-tv*).
+
+| English | Nederlands | Not |
+|---|---|---|
+| Channel | Zender | Kanaal |
+| All Channels | Alle zenders | |
+| Episode | Aflevering | Episode |
+| Season | Seizoen | |
+| Series | Serie(s) | |
+| Film / Movie | Film | |
+| Watchlist | Kijklijst | Watchlist |
+| Continue Watching | Verder kijken | |
+| Recently Watched | Recent bekeken | |
+| Up Next | Hierna (TV) / Volgende aflevering (series) | |
+| Library | Bibliotheek | |
+| Source | Bron (playlist/account) | Broncode |
+| Playlist | Playlist | Afspeellijst |
+| Provider | Provider | Aanbieder |
+| TV Guide | Tv-gids | EPG (except in technical texts) |
+| Live TV | Live-tv | |
+| Catch-up | Terugkijken | Catch-up |
+| Start Over | Vanaf begin | Herstarten |
+| Back to Live | Terug naar live | |
+| Play | Speel af (button) / Afspelen | Spelen |
+| Resume | Hervat | Doorgaan |
+| Watched / Unwatched | Bekeken / Niet bekeken | Gezien |
+| Favorites | Favorieten | |
+| Settings | Instellingen | |
+| Playback | Afspelen | Weergave |
+| Player | Speler | Player |
+| Buffer | Buffer | |
+| Stream | Stream | Stroom |
+| Subtitles | Ondertiteling | |
+| Audio (track) | Audio / Audiospoor | Geluid |
+| Picture Format | Beeldformaat | |
+| Zapping / switch channels | Zappen / van zender wisselen | |
+| Match (with TMDB) | Koppelen / Koppeling | Matchen |
+| Sync (Simkl, iCloud) | Synchroniseren / Synchronisatie | |
+| Hidden / Hide | Verborgen / Verberg | Onzichtbaar |
+| Version (of a title) | Versie | |
+| Key (API key) | Sleutel / API-sleutel | |
+| Backup | Reservekopie | Back-up (except in short labels) |
+| Credentials / Sign-in | Inloggegevens / Inloggen | |
+| Save | Bewaar | Opslaan |
+| Select (remote button) | Selecteer | OK |
+| Long press / Hold Select | lang drukken / houd Selecteer ingedrukt | |
+| Home | Home | Startpagina |
+| Edit Info | Info bewerken | |
+| More Like This | Vergelijkbaar | |
+| Coming soon | Binnenkort | |
