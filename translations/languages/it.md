@@ -1,6 +1,6 @@
 # Translations: it
 
-All texts of the app with their translation, by part of the app — 1005 of 1005 translated.
+All texts of the app with their translation, by part of the app — 1006 of 1006 translated.
 
 To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/new?template=translation.yml) or edit [`it.json`](it.json) — this table is generated from it. Fixed terms: [glossary](../glossary.md).
 
@@ -9,7 +9,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 ## Contents
 
 - [Welcome and setup](#welcome-and-setup) (56)
-- [Home](#home) (14)
+- [Home](#home) (16)
 - [Live TV and TV guide](#live-tv-and-tv-guide) (30)
 - [Player](#player) (45)
 - [Catch-up](#catch-up) (38)
@@ -22,7 +22,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 - [Settings: TMDB, Simkl and MDBList](#settings-tmdb-simkl-and-mdblist) (89)
 - [Settings: iCloud and backup](#settings-icloud-and-backup) (26)
 - [Manage in Browser](#manage-in-browser) (65)
-- [Settings: general and about](#settings-general-and-about) (195)
+- [Settings: general and about](#settings-general-and-about) (194)
 
 ## Welcome and setup
 
@@ -100,9 +100,11 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | New Series | Nuove serie |
 | Not in Recommendations | Non nei consigli |
 | Nothing Here Yet | Ancora niente qui |
+| Remove | Rimuovi |
 | Remove from Continue Watching | Rimuovi da Continua a guardare |
 | Trending Movies | Film di tendenza |
 | Trending Series | Serie di tendenza |
+| Up Next: S‹1› E‹2› | A seguire: S‹1› E‹2› |
 
 ## Live TV and TV guide
 
@@ -1035,7 +1037,6 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Really reset the app? | Vuoi davvero reimpostare l'app? |
 | Reconnect Automatically | Riconnetti automaticamente |
 | Red | Rosso |
-| Remove | Rimuovi |
 | Remove Key | Rimuovi chiave |
 | Remove the MDBList key? | Rimuovere la chiave MDBList? |
 | Remove the TMDB key? | Rimuovere la chiave TMDB? |

@@ -2,7 +2,7 @@
 
 The app's English texts and their translations. Anyone can suggest a better wording or a new language.
 
-**Just reading?** [`languages/de.md`](languages/de.md) (German), [`languages/fr.md`](languages/fr.md) (French), [`languages/es.md`](languages/es.md) (Spanish) and [`languages/it.md`](languages/it.md) (Italian) show all texts as a table, grouped by part of the app. The [glossary](glossary.md) lists the fixed terms.
+**Just reading?** [`languages/de.md`](languages/de.md) (German), [`languages/fr.md`](languages/fr.md) (French), [`languages/es.md`](languages/es.md) (Spanish), [`languages/it.md`](languages/it.md) (Italian) and [`languages/pt-BR.md`](languages/pt-BR.md) (Brazilian Portuguese) show all texts as a table, grouped by part of the app. The [glossary](glossary.md) lists the fixed terms.
 
 ## Found a bad translation?
 
@@ -10,7 +10,7 @@ The app's English texts and their translations. Anyone can suggest a better word
 
 ## Want to fix it yourself?
 
-1. Open the file of your language in [`languages/`](languages), e.g. [`languages/de.json`](languages/de.json), [`languages/fr.json`](languages/fr.json), [`languages/es.json`](languages/es.json) or [`languages/it.json`](languages/it.json).
+1. Open the file of your language in [`languages/`](languages), e.g. [`languages/de.json`](languages/de.json), [`languages/fr.json`](languages/fr.json), [`languages/es.json`](languages/es.json), [`languages/it.json`](languages/it.json) or [`languages/pt-BR.json`](languages/pt-BR.json).
 2. Each line is `"English text" : "translation"`. Change only the right-hand side. An empty `""` means "not translated yet" (the app then shows English).
 3. Open a pull request.
 
@@ -43,6 +43,10 @@ Une traduction maladroite ? Signalez-la par une [issue](https://github.com/vioko
 ## Italiano
 
 Una traduzione poco riuscita? Segnalala con una [issue](https://github.com/viokoni/viokoni/issues/new?template=translation.yml), meglio se con uno screenshot e il punto dell'app. Tutti i testi si leggono in [`languages/it.md`](languages/it.md), i termini fissi nel [glossario](glossary.md). Per correggere tu stesso: [`languages/it.json`](languages/it.json) tramite pull request; cambia solo la parte destra e mantieni i segnaposto come `%@` e `%lld`.
+
+## Português (Brasil)
+
+Achou uma tradução ruim? Avise por uma [issue](https://github.com/viokoni/viokoni/issues/new?template=translation.yml), de preferência com uma captura de tela e o lugar no app. Todos os textos podem ser lidos em [`languages/pt-BR.md`](languages/pt-BR.md) e os termos fixos no [glossário](glossary.md). Para corrigir você mesmo: [`languages/pt-BR.json`](languages/pt-BR.json) por pull request; altere só a parte da direita e mantenha marcadores como `%@` e `%lld`.
 
 ## Deutsch
 

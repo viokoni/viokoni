@@ -908,6 +908,7 @@
   "Unlock the full browser management on the Apple TV (Settings) to change this.": "Débloquez la gestion complète dans le navigateur sur l'Apple TV (Réglages) pour modifier ceci.",
   "Until the App Quits": "Jusqu'à la fermeture de l'app",
   "Up Next": "À suivre",
+  "Up Next: S%lld E%lld": "À suivre : S%1$lld E%2$lld",
   "Updated": "Mis à jour",
   "Updated %@": "Mis à jour %@",
   "Updating sources…": "Mise à jour des sources…",

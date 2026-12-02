@@ -223,3 +223,56 @@ Address: informal **tu** (as Apple does in Italian), sentence case for titles an
 | Edit Info | Modifica info | |
 | More Like This | Simili | |
 | Coming soon | Prossimamente | |
+
+## Portuguese (Brazil) (pt-BR)
+
+Address: **você** (as Apple does in Brazilian Portuguese), sentence case for titles and buttons. Quotes as “…”.
+
+| English | Português (Brasil) | Not |
+|---|---|---|
+| Channel | Canal | |
+| All Channels | Todos os canais | |
+| Episode | Episódio | Capítulo |
+| Season | Temporada | |
+| Series | Série(s) | Seriado |
+| Film / Movie | Filme | |
+| Watchlist | Minha lista | Watchlist |
+| Continue Watching | Continuar assistindo | |
+| Recently Watched | Vistos recentemente | |
+| Up Next | A seguir (TV) / Próximo episódio (séries) | |
+| Library | Biblioteca | Livraria |
+| Source | Fonte (playlist/conta) | Código-fonte |
+| Playlist | Playlist | Lista de reprodução |
+| Provider | Provedor | Fornecedor |
+| TV Guide | Guia de TV | EPG (except in technical texts) |
+| Live TV | TV ao vivo | |
+| Catch-up | Replay | |
+| Start Over | Do início | Reiniciar |
+| Back to Live | Voltar ao vivo | |
+| Play | Reproduzir (button) | Jogar, Tocar |
+| Resume | Retomar | Continuar |
+| Watched / Unwatched | Assistido / Não assistido | Visto |
+| Favorites | Favoritos | |
+| Settings | Ajustes | Configurações |
+| Playback | Reprodução | |
+| Player | Player | Reprodutor |
+| Buffer | Buffer | |
+| Stream | Stream | Fluxo |
+| Subtitles | Legendas | Subtítulos |
+| Audio (track) | Áudio / Faixa de áudio | Som |
+| Picture Format | Formato da imagem | |
+| Zapping / switch channels | Zapear / trocar de canal | |
+| Match (with TMDB) | Associar / Associação | Combinar, Match |
+| Sync (Simkl, iCloud) | Sincronizar / Sincronização | |
+| Hidden / Hide | Oculto / Ocultar | Escondido |
+| Version (of a title) | Versão | |
+| Key (API key) | Chave / Chave de API | |
+| Backup | Backup | Cópia de segurança |
+| Credentials / Sign-in | Credenciais / Login | |
+| Save | Salvar | Guardar |
+| Select (remote button) | Selecionar | OK |
+| Long press / Hold Select | toque longo / mantenha Selecionar pressionado | |
+| Home | Início | Home |
+| Edit Info | Editar informações | |
+| More Like This | Semelhantes | |
+| Coming soon | Em breve | |

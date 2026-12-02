@@ -1,6 +1,6 @@
 # Translations: de
 
-All texts of the app with their translation, by part of the app — 1005 of 1005 translated.
+All texts of the app with their translation, by part of the app — 1006 of 1006 translated.
 
 To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/new?template=translation.yml) or edit [`de.json`](de.json) — this table is generated from it. Fixed terms: [glossary](../glossary.md).
 
@@ -9,7 +9,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 ## Contents
 
 - [Welcome and setup](#welcome-and-setup) (56)
-- [Home](#home) (14)
+- [Home](#home) (16)
 - [Live TV and TV guide](#live-tv-and-tv-guide) (30)
 - [Player](#player) (45)
 - [Catch-up](#catch-up) (38)
@@ -22,7 +22,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 - [Settings: TMDB, Simkl and MDBList](#settings-tmdb-simkl-and-mdblist) (89)
 - [Settings: iCloud and backup](#settings-icloud-and-backup) (26)
 - [Manage in Browser](#manage-in-browser) (65)
-- [Settings: general and about](#settings-general-and-about) (195)
+- [Settings: general and about](#settings-general-and-about) (194)
 
 ## Welcome and setup
 
@@ -100,9 +100,11 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | New Series | Neue Serien |
 | Not in Recommendations | Nicht in Empfehlungen |
 | Nothing Here Yet | Noch nichts da |
+| Remove | Entfernen |
 | Remove from Continue Watching | Aus „Weiterschauen“ entfernen |
 | Trending Movies | Filme im Trend |
 | Trending Series | Serien im Trend |
+| Up Next: S‹1› E‹2› | Als Nächstes: S‹1› E‹2› |
 
 ## Live TV and TV guide
 
@@ -1035,7 +1037,6 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Really reset the app? | App wirklich zurücksetzen? |
 | Reconnect Automatically | Automatisch neu verbinden |
 | Red | Rot |
-| Remove | Entfernen |
 | Remove Key | Schlüssel entfernen |
 | Remove the MDBList key? | MDBList-Schlüssel entfernen? |
 | Remove the TMDB key? | TMDB-Schlüssel entfernen? |
