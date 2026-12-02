@@ -329,3 +329,50 @@ Address: informal **je** (as Apple does in Dutch), sentence case for titles and 
 | Edit Info | Info bewerken | |
 | More Like This | Vergelijkbaar | |
 | Coming soon | Binnenkort | |
+
+## Portuguese (Portugal) (pt-PT)
+
+European Portuguese, not a copy of pt-BR. Address as Apple does in Portugal: verbs in the third person without "você" (*Toque*, *Introduza*), possessives with the article (*o seu*, *a sua*). Infinitive instead of gerund (*a carregar*, not *carregando*). "a app" is feminine. Sentence case; quotes as «…».
+
+| English | Português (Portugal) | Not (pt-BR) |
+|---|---|---|
+| Channel | Canal | |
+| Episode | Episódio | |
+| Season | Temporada | |
+| Series | Série(s) | |
+| Film / Movie | Filme | |
+| Watchlist | A minha lista | Minha lista |
+| Continue Watching | Continuar a ver | Continuar assistindo |
+| Recently Watched | Vistos recentemente | |
+| Watched / Unwatched | Visto / Não visto | Assistido |
+| Up Next | A seguir | |
+| Library | Biblioteca | |
+| Source | Fonte | |
+| Provider | Fornecedor | Provedor |
+| TV Guide | Guia de TV | |
+| Live TV | TV em direto | TV ao vivo |
+| Catch-up | Replay | |
+| Start Over | Desde o início | Do início |
+| Back to Live | Voltar ao direto | Voltar ao vivo |
+| Play | Reproduzir | |
+| Resume | Retomar | |
+| Player | Leitor | Player |
+| Settings | Definições | Ajustes |
+| Screen | Ecrã | Tela |
+| Phone | Telemóvel | Celular |
+| User / Username | Utilizador / Nome de utilizador | Usuário |
+| File | Ficheiro | Arquivo |
+| Save | Guardar | Salvar |
+| Sign in / Sign-in | Iniciar sessão / Início de sessão | Login, Entrar |
+| Download | Descarga / Transferência | Download |
+| Key (API key) | Chave / Chave de API | |
+| Backup | Cópia de segurança | Backup |
+| Remote | Comando | Controle remoto |
+| Poster | Póster | Pôster |
+| Subtitles | Legendas | |
+| Match (with TMDB) | Associar / Associação | |
+| Hidden / Hide | Oculto / Ocultar | |
+| Select (remote button) | Selecionar | OK |
+| Home | Início | |
+| More Like This | Semelhantes | |
+| Coming soon | Brevemente | Em breve |
