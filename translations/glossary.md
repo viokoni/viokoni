@@ -376,3 +376,57 @@ European Portuguese, not a copy of pt-BR. Address as Apple does in Portugal: ver
 | Home | Início | |
 | More Like This | Semelhantes | |
 | Coming soon | Brevemente | Em breve |
+
+## Polish (pl)
+
+Address: informal **ty** (as Apple does in Polish), lowercase "ty/twój" inside sentences. Polish quotation marks „…”. Numbers: four plural forms (1 kanał, 2–4 kanały, 5+ kanałów); texts with several numbers or a number in a sentence use a colon instead ("Aktywne: 3"), so no form is wrong.
+
+| English | Polski | Not |
+|---|---|---|
+| Channel | Kanał | Stacja |
+| All Channels | Wszystkie kanały | |
+| Episode | Odcinek | Epizod |
+| Season | Sezon | |
+| Series | Serial(e) | Seria |
+| Film / Movie | Film | |
+| Watchlist | Moja lista | Lista obserwowanych, Watchlista |
+| Continue Watching | Oglądaj dalej | Kontynuuj oglądanie |
+| Recently Watched | Ostatnio oglądane | |
+| Up Next | Następnie (TV) / Następny odcinek (seriale) | |
+| Library | Biblioteka | Mediateka |
+| Source | Źródło (playlista/konto) | Kod źródłowy |
+| Playlist | Playlista | Lista odtwarzania |
+| Provider | Dostawca | Provider |
+| TV Guide | Program TV | Przewodnik, EPG (except in technical texts) |
+| Live TV | TV na żywo | Live TV |
+| Catch-up | Catch-up | |
+| Start Over | Od początku | Uruchom ponownie |
+| Back to Live | Wróć na żywo | |
+| Play | Odtwórz (button) | Graj |
+| Resume | Wznów | |
+| Watched / Unwatched | Obejrzane / Nieobejrzane | |
+| Favorites | Ulubione | |
+| Settings | Ustawienia | |
+| Playback | Odtwarzanie | |
+| Player | Odtwarzacz | Player |
+| Mini Player | Miniodtwarzacz | |
+| Buffer | Bufor | |
+| Stream | Strumień | Stream |
+| Subtitles | Napisy | Podpisy |
+| Audio (track) | Dźwięk / Ścieżka dźwiękowa | Audio |
+| Picture Format | Format obrazu | |
+| Zapping / switch channels | Przełączanie kanałów | Zapping |
+| Match (with TMDB) | Przypisz / Przypisanie | Dopasuj, Match |
+| Sync (Simkl, iCloud) | Synchronizuj / Synchronizacja | |
+| Hidden / Hide | Ukryte / Ukryj | |
+| Version (of a title) | Wersja | |
+| Key (API key) | Klucz / Klucz API | |
+| Backup | Kopia zapasowa | Backup |
+| Credentials / Sign-in | Dane logowania / Logowanie | |
+| Save | Zachowaj | Zapisz (fine, but we use "Zachowaj") |
+| Select (remote button) | Wybierz | OK |
+| Home | Start | Home, Strona główna |
+| More Like This | Podobne | |
+| Edit Info | Edytuj informacje | |
+| Manage in Browser | Przez przeglądarkę (short, sidebar) | Zarządzaj w przeglądarce |
+| Coming soon | Wkrótce | |

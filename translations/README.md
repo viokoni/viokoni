@@ -2,7 +2,7 @@
 
 The app's English texts and their translations. Anyone can suggest a better wording or a new language.
 
-**Just reading?** [`languages/de.md`](languages/de.md) (German), [`languages/fr.md`](languages/fr.md) (French), [`languages/es.md`](languages/es.md) (Spanish), [`languages/it.md`](languages/it.md) (Italian), [`languages/pt-BR.md`](languages/pt-BR.md) (Brazilian Portuguese), [`languages/pt-PT.md`](languages/pt-PT.md) (European Portuguese) and [`languages/nl.md`](languages/nl.md) (Dutch) show all texts as a table, grouped by part of the app. The [glossary](glossary.md) lists the fixed terms.
+**Just reading?** [`languages/de.md`](languages/de.md) (German), [`languages/fr.md`](languages/fr.md) (French), [`languages/es.md`](languages/es.md) (Spanish), [`languages/it.md`](languages/it.md) (Italian), [`languages/pt-BR.md`](languages/pt-BR.md) (Brazilian Portuguese), [`languages/pt-PT.md`](languages/pt-PT.md) (European Portuguese), [`languages/nl.md`](languages/nl.md) (Dutch) and [`languages/pl.md`](languages/pl.md) (Polish) show all texts as a table, grouped by part of the app. The [glossary](glossary.md) lists the fixed terms.
 
 ## Found a bad translation?
 
@@ -10,8 +10,8 @@ The app's English texts and their translations. Anyone can suggest a better word
 
 ## Want to fix it yourself?
 
-1. Open the file of your language in [`languages/`](languages), e.g. [`languages/de.json`](languages/de.json), [`languages/fr.json`](languages/fr.json), [`languages/es.json`](languages/es.json), [`languages/it.json`](languages/it.json), [`languages/pt-BR.json`](languages/pt-BR.json), [`languages/pt-PT.json`](languages/pt-PT.json) or [`languages/nl.json`](languages/nl.json).
-2. Each line is `"English text" : "translation"`. Change only the right-hand side. An empty `""` means "not translated yet" (the app then shows English).
+1. Open the file of your language in [`languages/`](languages), e.g. [`languages/de.json`](languages/de.json), [`languages/fr.json`](languages/fr.json), [`languages/es.json`](languages/es.json), [`languages/it.json`](languages/it.json), [`languages/pt-BR.json`](languages/pt-BR.json), [`languages/pt-PT.json`](languages/pt-PT.json), [`languages/nl.json`](languages/nl.json) or [`languages/pl.json`](languages/pl.json).
+2. Each line is `"English text" : "translation"`. Change only the right-hand side. An empty `""` means "not translated yet" (the app then shows English). Texts with a number in Polish have plural forms in the app; the file shows the form for 5 and more, so describe changes to those in an issue.
 3. Open a pull request.
 
 ### Placeholders

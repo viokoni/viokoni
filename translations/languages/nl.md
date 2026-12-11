@@ -1,6 +1,6 @@
 # Translations: nl
 
-All texts of the app with their translation, by part of the app — 1006 of 1006 translated.
+All texts of the app with their translation, by part of the app — 1158 of 1158 translated.
 
 To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/new?template=translation.yml) or edit [`nl.json`](nl.json) — this table is generated from it. Fixed terms: [glossary](../glossary.md).
 
@@ -10,19 +10,20 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 
 - [Welcome and setup](#welcome-and-setup) (56)
 - [Home](#home) (16)
-- [Live TV and TV guide](#live-tv-and-tv-guide) (30)
-- [Player](#player) (45)
-- [Catch-up](#catch-up) (38)
-- [Movies and series](#movies-and-series) (150)
+- [Live TV and TV guide](#live-tv-and-tv-guide) (29)
+- [Player](#player) (54)
+- [Catch-up](#catch-up) (39)
+- [Movies and series](#movies-and-series) (162)
 - [Search](#search) (14)
-- [Matching with TMDB](#matching-with-tmdb) (104)
-- [Settings: sources](#settings-sources) (92)
-- [Settings: playback and subtitles](#settings-playback-and-subtitles) (26)
+- [Matching with TMDB](#matching-with-tmdb) (105)
+- [Settings: sources](#settings-sources) (95)
+- [Settings: playback and subtitles](#settings-playback-and-subtitles) (25)
 - [Settings: categories and PIN](#settings-categories-and-pin) (57)
 - [Settings: TMDB, Simkl and MDBList](#settings-tmdb-simkl-and-mdblist) (89)
 - [Settings: iCloud and backup](#settings-icloud-and-backup) (26)
 - [Manage in Browser](#manage-in-browser) (65)
-- [Settings: general and about](#settings-general-and-about) (194)
+- [Settings: general and about](#settings-general-and-about) (205)
+- [Other texts](#other-texts) (114)
 
 ## Welcome and setup
 
@@ -135,7 +136,6 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Show as Guide | Toon als gids |
 | Show as List | Toon als lijst |
 | Sport | Sport |
-| Start Over | Vanaf begin |
 | Swipe a channel to the right to add it. | Veeg een zender naar rechts om hem toe te voegen. |
 | This category is locked | Deze categorie is vergrendeld |
 | Up Next | Hierna |
@@ -146,10 +146,12 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | English | nl |
 |---|---|
 | ‹1› Channels | ‹1› zenders |
+| Added to Favorites | Toegevoegd aan favorieten |
 | Audio | Audio |
 | Audio Description | Audiodescriptie |
 | Audio plays, but AVPlayer cannot display the video format of this stream. Play it with another player. | Het geluid speelt, maar AVPlayer kan het videoformaat van deze stream niet tonen. Speel hem af met een andere speler. |
-| Back 10 Seconds | 10 seconden terug |
+| Back (←) | Terug (←) |
+| Back 1 Minute | 1 minuut terug |
 | Back to Live | Terug naar live |
 | Channels | Zenders |
 | Close | Sluit |
@@ -158,10 +160,14 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Default | Standaard |
 | Forced | Geforceerd |
 | Forward | Vooruit |
-| Forward 10 Seconds | 10 seconden vooruit |
+| Forward (→) | Vooruit (→) |
+| Forward 1 Minute | 1 minuut vooruit |
+| Keyboard | Toetsenbord |
 | LIVE | LIVE |
 | Live | Live |
 | Live −‹1› | Live −‹1› |
+| Mini Player | Minispeler |
+| Mini Player (⌥⌘M) | Minispeler (⌥⌘M) |
 | Next Channel | Volgende zender |
 | Next Episode | Volgende aflevering |
 | Next: ‹1› ‹2› | Hierna: ‹1› ‹2› |
@@ -169,17 +175,20 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | No Programme Info | Geen programma-info |
 | No stream URL could be built for this title. Try signing in again. | Er kon geen stream-URL voor deze titel worden gemaakt. Probeer opnieuw in te loggen. |
 | Normal | Normaal |
-| Options | Opties |
 | Other Version | Andere versie |
 | Pause | Pauze |
 | Picture Format | Beeldformaat |
+| Picture in Picture | Beeld-in-beeld |
+| Picture in Picture (⌥⌘P) | Beeld-in-beeld (⌥⌘P) |
 | Play with ‹1› | Speel af met ‹1› |
 | Play/Pause | Afspelen/pauzeren |
 | Playback Speed | Afspeelsnelheid |
 | Player | Speler |
 | Previous Channel | Vorige zender |
 | Previous Episode | Vorige aflevering |
-| Subtitles | Ondertiteling |
+| Removed from Favorites | Verwijderd uit favorieten |
+| Show Controls | Bediening tonen |
+| Sound Off | Geluid uit |
 | This stream could not be played. | Deze stream kon niet worden afgespeeld. |
 | This stream could not be played. It may be offline or use an unsupported format. | Deze stream kon niet worden afgespeeld. Misschien is hij offline of heeft hij een niet-ondersteund formaat. |
 | This title is provided as .‹1›, which AVPlayer cannot decode. Play it with another player. | Deze titel wordt geleverd als .‹1›, dat AVPlayer niet kan decoderen. Speel hem af met een andere speler. |
@@ -195,6 +204,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 
 | English | nl |
 |---|---|
+| ‹1› · ‹2› min | ‹1› · ‹2› min |
 | ‹1› airings | ‹1› uitzendingen |
 | ‹1› more days | nog ‹1› dagen |
 | ‹1› more hours | nog ‹1› uur |
@@ -241,6 +251,8 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 |  of ‹1› |  van ‹1› |
 | ‹1› votes | ‹1› stemmen |
 | ‹1› · ‹2› — other episode list | ‹1› · ‹2› — andere afleveringslijst |
+| ‹1› · ‹2› Versions, Different Lengths | ‹1› · ‹2› versies, verschillend lang |
+| ‹1› · Also as Double Episode | ‹1› · ook als dubbele aflevering |
 | ‹1› · Season ‹2›, Episode ‹3› | ‹1› · Seizoen ‹2›, aflevering ‹3› |
 | ‹1› episodes | ‹1› afleveringen |
 | ‹1› Mbit/s | ‹1› Mbit/s |
@@ -268,9 +280,13 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Could Not Load | Laden mislukt |
 | Country | Land |
 | Created by ‹1› | Gemaakt door ‹1› |
+| Default Version | Standaardversie |
 | Details | Details |
+| Different Length | Andere lengte |
 | Directed by ‹1› | Regie: ‹1› |
 | Documentary | Documentaire |
+| Double Episode | Dubbele aflevering |
+| Double Episode ‹1›–‹2› | Dubbele aflevering ‹1›–‹2› |
 | Edit Info | Info bewerken |
 | Ended | Afgelopen |
 | EPISODE ‹1› | AFLEVERING ‹1› |
@@ -285,6 +301,8 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Filter Movies | Filter films |
 | Filter Series | Filter series |
 | First aired | Eerst uitgezonden |
+| Guest | Gast |
+| Guest · ‹1› | Gast · ‹1› |
 | High | Hoog |
 | IDs | ID's |
 | IMDb ID | IMDb-ID |
@@ -333,6 +351,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Play from ‹1› | Speel af vanaf ‹1› |
 | Play from the Start | Speel af vanaf begin |
 | Play S‹1› E‹2› | Speel S‹1› A‹2› af |
+| Play “‹1›” | ‘‹1›’ afspelen |
 | Provided as .‹1› — AVPlayer cannot decode this format. Choose VLC in Settings → Playback. | Geleverd als .‹1›: AVPlayer kan dit formaat niet decoderen. Kies VLC in Instellingen → Afspelen. |
 | Provider rating | Beoordeling van provider |
 | Ratings | Beoordelingen |
@@ -363,7 +382,9 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Source | Bron |
 | SPECIAL ‹1› | SPECIAL ‹1› |
 | Specials | Specials |
+| Start Over | Vanaf begin |
 | Talk show | Talkshow |
+| The cast could not be loaded. | De cast kon niet worden geladen. |
 | The episode list could not be loaded. Check your connection and try again. | De afleveringslijst kon niet worden geladen. Controleer je verbinding en probeer het opnieuw. |
 | The movie list could not be loaded. Check your connection and try again. | De filmlijst kon niet worden geladen. Controleer je verbinding en probeer het opnieuw. |
 | The series list could not be loaded. Check your connection and try again. | De serielijst kon niet worden geladen. Controleer je verbinding en probeer het opnieuw. |
@@ -374,18 +395,19 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | This title cannot be played. | Deze titel kan niet worden afgespeeld. |
 | title.kind.series | Serie |
 | TMDB ID | TMDB-ID |
+| TMDB lists no cast for this episode. | TMDB noemt geen cast voor deze aflevering. |
 | TMDB rating | TMDB-beoordeling |
 | Try Again | Probeer opnieuw |
 | Type | Type |
 | Version | Versie |
-| Version ‹1› | Versie ‹1› |
-| Version ‹1› | Versie ‹1› |
 | Video | Video |
 | Watched | Bekeken |
 | Watched ‹1› | Bekeken ‹1› |
 | Watchlist | Kijklijst |
 | Watchlist Only | Alleen kijklijst |
 | With ‹1› | Met ‹1› |
+| With a TMDB key, the cast of the episode appears here. | Met een TMDB-sleutel staat hier de cast van de aflevering. |
+| Written by ‹1› | Scenario: ‹1› |
 | Your Progress | Je voortgang |
 | Your provider sends no further details for this title. | Je provider levert geen verdere details voor deze titel. |
 
@@ -426,6 +448,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Background | Achtergrond |
 | Change Match | Wijzig koppeling |
 | Chosen by You | Door jou gekozen |
+| Device Language | Apparaattaal |
 | English | Engels |
 | Every title without a TMDB entry, as fast as TMDB allows. Your providers get at most two requests at a time. What is matched stays when you stop. | Elke titel zonder TMDB-item, zo snel als TMDB toestaat. Je providers krijgen maximaal twee verzoeken tegelijk. Wat gekoppeld is, blijft als je stopt. |
 | Film on TMDB | Film op TMDB |
@@ -558,11 +581,13 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | No playlist URL is stored. | Er is geen playlist-URL bewaard. |
 | Not set · from the playlist, if it names one | Niet ingesteld · uit de playlist, als die er een noemt |
 | Not signed in. | Niet ingelogd. |
+| Not updated: ‹1› | Niet bijgewerkt: ‹1› |
 | Offline | Offline |
 | Password | Wachtwoord |
 | Playlist URLs | Playlist-URL's |
 | Please enter a valid server URL, e.g. http://example.com:8080 | Voer een geldige server-URL in, bijv. http://example.com:8080 |
 | Recommended: ‹1›, as this guide reaches about ‹2› days ahead. | Aanbevolen: ‹1›, omdat deze gids ongeveer ‹2› dagen vooruit reikt. |
+| Refresh Catalog | Ververs catalogus |
 | Refresh TV Guide Now | Ververs tv-gids nu |
 | Remove ‹1›? | ‹1› verwijderen? |
 | Remove Source | Verwijder bron |
@@ -608,6 +633,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | TV Guide Refresh | Tv-gids verversen |
 | TV Guide URL: the address of an XMLTV programme guide from your provider, often ending in .xml or .xml.gz. Leave it empty if your playlist already includes a guide — vioKoni then uses that one. Tip: the input also appears on your iPhone, where you can paste it. | Tv-gids-URL: het adres van een XMLTV-programmagids van je provider, vaak eindigend op .xml of .xml.gz. Laat leeg als je playlist al een gids bevat; vioKoni gebruikt die dan. Tip: het veld verschijnt ook op je iPhone, waar je het kunt plakken. |
 | Unlimited | Onbeperkt |
+| Updated | Bijgewerkt |
 | Updated ‹1› | Bijgewerkt ‹1› |
 | Username | Gebruikersnaam |
 | Username or password is incorrect. | Gebruikersnaam of wachtwoord is onjuist. |
@@ -643,7 +669,6 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Turn hardware decoding off only for a black or garbled picture. Matching (AetherEngine) also needs “Match Content” in the Apple TV settings. | Zet hardwaredecodering alleen uit bij een zwart of vervormd beeld. Aanpassen (AetherEngine) vereist ook ‘Pas inhoud aan’ in de Apple TV-instellingen. |
 | White | Wit |
 | Yellow | Geel |
-| Zap Channels With Up/Down | Zap met omhoog/omlaag |
 
 ## Settings: categories and PIN
 
@@ -928,13 +953,14 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Acknowledgements | Dankbetuigingen |
 | Add M3U Playlist | Voeg M3U-playlist toe |
 | Add Xtream Codes Account | Voeg Xtream Codes-account toe |
+| Advanced | Geavanceerd |
 | All matched | Alles gekoppeld |
 | All Watched Series | Alle bekeken series |
 | Already running | Al bezig |
 | API Key | API-sleutel |
 | App | App |
 | Appearance | Weergave |
-| Apple's own player. Cannot play MKV and some live streams. | De speler van Apple. Speelt geen MKV en sommige livestreams niet af. |
+| Apple's own player: only MP4 and HLS, no MKV. Uses the least power, good for AirPlay. | De eigen speler van Apple: alleen MP4 en HLS, geen MKV. Verbruikt de minste stroom, goed voor AirPlay. |
 | Audio & Subtitles | Audio en ondertiteling |
 | Audio Language | Audiotaal |
 | Blue | Blauw |
@@ -954,10 +980,10 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Content Notice | Inhoudsmelding |
 | Continue | Ga door |
 | Continue Watching | Verder kijken |
+| Controls | Bediening |
 | Deinterlacing | Deïnterlacing |
 | Delete the watch history for every source? | Kijkgeschiedenis van alle bronnen verwijderen? |
 | Delete Watch History | Verwijder kijkgeschiedenis |
-| Device Language | Apparaattaal |
 | Device Language (‹1›) | Apparaattaal (‹1›) |
 | Element Size | Grootte van elementen |
 | Enter PIN to Manage Sources | Voer pincode in om bronnen te beheren |
@@ -966,6 +992,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Fill (crop edges) | Vullen (randen bijsnijden) |
 | Fills the screen and crops the edges. | Vult het scherm en snijdt de randen bij. |
 | Fills the screen and distorts the picture. | Vult het scherm en vervormt het beeld. |
+| Fills the screen when little of the picture would be cut off, otherwise keeps the whole picture. | Vult het scherm als er maar weinig van het beeld wegvalt, anders blijft het hele beeld zichtbaar. |
 | Fit (black bars) | Passend (zwarte balken) |
 | For AetherEngine and AVPlayer. VLC always plays live TV as MPEG-TS. | Voor AetherEngine en AVPlayer. VLC speelt live-tv altijd als MPEG-TS. |
 | From the provider ‹1› · found automatically ‹2› · matched by you ‹3› | Van de provider ‹1› · automatisch gevonden ‹2› · door jou gekoppeld ‹3› |
@@ -978,8 +1005,10 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | If a title fails, the player offers the other players. | Als een titel mislukt, biedt de speler de andere spelers aan. |
 | Installed | Geïnstalleerd |
 | Interface | Interface |
-| Keep the buffer small for quick zapping. | Houd de buffer klein voor snel zappen. |
+| Keep the buffer small for quick zapping. Up/Down are the arrow keys of a keyboard. | Houd de buffer klein voor snel zappen. Omhoog/omlaag zijn de pijltjestoetsen van een toetsenbord. |
+| Keep the buffer small for quick zapping. With the switch on, ↑ and ↓ change the channel; ⌘↑ and ⌘↓ always do. | Houd de buffer klein om snel te zappen. Met de schakelaar aan wisselen ↑ en ↓ van zender; ⌘↑ en ⌘↓ doen dat altijd. |
 | Keeps the whole picture, with black bars where needed. | Toont het hele beeld, met zwarte balken waar nodig. |
+| Language | Taal |
 | Large (6 s) | Groot (6 s) |
 | Large pictures with the title, the lists one after the other. | Grote afbeeldingen met de titel, de lijsten na elkaar. |
 | Large — easier to read | Groot: beter leesbaar |
@@ -1001,7 +1030,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | MDBList rejected this key. Nothing was changed. | MDBList heeft deze sleutel geweigerd. Er is niets gewijzigd. |
 | Medium (3 s) | Middel (3 s) |
 | Merged Across Sources | Samengevoegd over bronnen |
-| MKV and TS through Apple's video pipeline, with HDR and Dolby Vision. | MKV en TS via de videopijplijn van Apple, met HDR en Dolby Vision. |
+| MKV and TS through Apple's video pipeline, with HDR and Dolby Vision. The default. | MKV en TS via de videopijplijn van Apple, met HDR en Dolby Vision. De standaard. |
 | Move Down | Omlaag |
 | Move to Top | Naar boven |
 | Move Up | Omhoog |
@@ -1015,7 +1044,6 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | None | Geen |
 | Not on TMDB | Niet op TMDB |
 | Not Set | Niet ingesteld |
-| Not updated: ‹1› | Niet bijgewerkt: ‹1› |
 | Off | Uit |
 | On | Aan |
 | One row of posters per list. | Eén rij posters per lijst. |
@@ -1030,7 +1058,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Play Next Episode Automatically | Volgende aflevering automatisch afspelen |
 | Playback | Afspelen |
 | Player Default | Standaard van speler |
-| Plays almost every format (MKV, TS, AVI). The default. | Speelt bijna elk formaat af (MKV, TS, AVI). De standaard. |
+| Plays almost every format (MKV, TS, AVI). | Speelt bijna elk formaat af (MKV, TS, AVI). |
 | Posters | Posters |
 | Purple | Paars |
 | Re-link Library | Koppel bibliotheek opnieuw |
@@ -1044,11 +1072,13 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Reset App deletes all settings, lists and stored keys on this Apple TV. | ‘App opnieuw instellen’ wist alle instellingen, lijsten en bewaarde sleutels op deze Apple TV. |
 | Reset App deletes all settings, lists and stored keys on this device. | ‘App opnieuw instellen’ wist alle instellingen, lijsten en bewaarde sleutels op dit apparaat. |
 | Reset the app? | App opnieuw instellen? |
+| Restart vioKoni | vioKoni opnieuw starten |
 | Rows switched off don't show on the catch-up page. Long-press a title there to move it to another row. | Uitgeschakelde rijen verschijnen niet op de pagina Terugkijken. Druk daar lang op een titel om hem naar een andere rij te verplaatsen. |
 | Scan the code to open the source of exactly this version. | Scan de code om de broncode van precies deze versie te openen. |
 | Select Opens Fullscreen Immediately | Selecteer opent direct volledig scherm |
 | Settings | Instellingen |
 | Settings → Accessibility → Subtitles & Captioning | Instellingen → Toegankelijkheid → Ondertiteling |
+| Settings… | Instellingen… |
 | Show All Channels | Toon alle zenders |
 | Show EPG Info Card | Toon EPG-infokaart |
 | Show Favorites | Toon favorieten |
@@ -1066,6 +1096,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Stretch | Uitrekken |
 | Style | Stijl |
 | Subtitle Style | Stijl van ondertiteling |
+| Subtitles | Ondertiteling |
 | Switch on another source before removing the last one. | Schakel eerst een andere bron in voordat je de laatste verwijdert. |
 | Tap a channel to show it in the TV guide again. Hiding acts on every source that has the channel. | Tik op een zender om hem weer in de tv-gids te tonen. Verbergen geldt voor elke bron die de zender heeft. |
 | Tap a title to show it on the catch-up page again, with all its repeats. | Tik op een titel om hem met al zijn herhalingen weer op de pagina Terugkijken te tonen. |
@@ -1073,12 +1104,15 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | The API key from mdblist.com → Preferences → API. | De API-sleutel van mdblist.com → Preferences → API. |
 | The buffer applies to VLC and AVPlayer. AetherEngine manages its own. Without the next episode starting automatically, the player closes at the end. | De buffer geldt voor VLC en AVPlayer. AetherEngine regelt zijn eigen buffer. Zonder automatisch starten van de volgende aflevering sluit de speler aan het eind. |
 | The key could not be stored on this device. | De sleutel kon niet op dit apparaat worden bewaard. |
+| The language and the start tab apply from the next launch. The color marks the focus in the TV guide. | Taal en starttabblad gelden vanaf de volgende start. De kleur markeert de focus in de tv-gids. |
+| The language of vioKoni is set in System Settings under General → Language & Region → Applications. | De taal van vioKoni stel je in bij Systeeminstellingen onder Algemeen → Taal en regio → Apps. |
+| The language of vioKoni is set in the iOS Settings under vioKoni → Language. | De taal van vioKoni stel je in bij de iOS-instellingen onder vioKoni → Taal. |
+| The new language shows after vioKoni restarts: press the TV button twice, swipe vioKoni up to close it, and open it again. | De nieuwe taal verschijnt na een herstart van vioKoni: druk twee keer op de tv-knop, veeg vioKoni omhoog om het te sluiten en open het opnieuw. |
 | The new playlist is added switched off. Switch it on in the list. | De nieuwe playlist wordt uitgeschakeld toegevoegd. Schakel hem in de lijst in. |
 | The new source is added switched off. Switch it on in the list. | De nieuwe bron wordt uitgeschakeld toegevoegd. Schakel hem in de lijst in. |
 | The numbers appear once the catalogs are loaded. Open Movies or Series, or wait a minute after launch. | De aantallen verschijnen zodra de catalogi zijn geladen. Open Films of Series, of wacht een minuut na het starten. |
 | The raw stream, for VLC and AetherEngine. | De onbewerkte stream, voor VLC en AetherEngine. |
 | The short "API Key" (32 characters) from themoviedb.org → Settings → API. The long "API Read Access Token" works too. | De korte ‘API Key’ (32 tekens) van themoviedb.org → Settings → API. Het lange ‘API Read Access Token’ werkt ook. |
-| The start tab applies from the next launch. The color marks the focus in the TV guide. | Het starttabblad geldt vanaf de volgende start. De kleur markeert de focus in de tv-gids. |
 | The Top Shelf shows what Home last loaded. Without a list, it shows the app's picture. | Top Shelf toont wat Home het laatst heeft geladen. Zonder lijst toont het de afbeelding van de app. |
 | This cannot be undone. | Dit kan niet ongedaan worden gemaakt. |
 | titles have TMDB data | titels hebben TMDB-gegevens |
@@ -1089,8 +1123,9 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | TMDB rejected the key. | TMDB heeft de sleutel geweigerd. |
 | Turn hardware decoding off only for a black or garbled picture. | Zet hardwaredecodering alleen uit bij een zwart of vervormd beeld. |
 | TV Guide | Tv-gids |
-| Updated | Bijgewerkt |
 | Verify Connection | Controleer verbinding |
+| Version ‹1› | Versie ‹1› |
+| Version ‹1› | Versie ‹1› |
 | Very large (10 s) — for weak connections | Zeer groot (10 s): voor zwakke verbindingen |
 | vioKoni is built on open source software and uses data from services that deserve the credit. | vioKoni is gebouwd op opensourcesoftware en gebruikt gegevens van diensten die de eer verdienen. |
 | vioKoni is built on open source software and uses data from services that deserve the credit. Select an entry to read it in full. | vioKoni is gebouwd op opensourcesoftware en gebruikt gegevens van diensten die de eer verdienen. Selecteer een item om het volledig te lezen. |
@@ -1100,3 +1135,123 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Without a match: ‹1› | Zonder treffer: ‹1› |
 | Xtream Codes · Offline | Xtream Codes · Offline |
 | Your library on all your Apple devices. | Je bibliotheek op al je Apple-apparaten. |
+| Zap Channels With Up/Down | Zap met omhoog/omlaag |
+
+## Other texts
+
+| English | nl |
+|---|---|
+| A … Z | A … Z |
+| Audio Delay | Audiovertraging |
+| Back 10 Seconds | 10 seconden terug |
+| Back to full screen | Terug naar volledig scherm |
+| Back to Player | Terug naar speler |
+| Back to Player (⌥⌘M) | Terug naar speler (⌥⌘M) |
+| Back. From the search results to the search field (⌘F too), there: clear it. | Terug. Van de zoekresultaten naar het zoekveld (ook ⌘F), daar: leegmaken. |
+| Bug fixes and improvements. | Bugfixes en verbeteringen. |
+| Catalog Updated | Catalogus bijgewerkt |
+| Channel list | Zenderlijst |
+| Channel list of the TV guide category | Zenderlijst van de categorie in de tv-gids |
+| Channel list or recently watched. In movies and Start Over: skip. | Zenderlijst of recent bekeken. Bij films en ‘Vanaf begin’: springen. |
+| Chapter ‹1› | Hoofdstuk ‹1› |
+| Chapters | Hoofdstukken |
+| Click | Klikken |
+| Click and hold | Klikken en vasthouden |
+| Click on the playing channel | Klikken op de spelende zender |
+| Click or Up | Klikken of Omhoog |
+| Close a list, hide the controls, then the mini player. Again: stop. | Lijst sluiten, bediening verbergen, dan minispeler. Nogmaals: stoppen. |
+| Close the player | Speler sluiten |
+| Double-tap also skips in Start Over. | Dubbeltikken springt ook bij ‘Vanaf begin’. |
+| Double-tap left or right | Links of rechts dubbeltikken |
+| Down | Omlaag |
+| Drag | Slepen |
+| Drag the timeline | Tijdlijn slepen |
+| Edit the title's info | Info van de titel bewerken |
+| Esc | Esc |
+| Esc · ⌘← | Esc · ⌘← |
+| Exit Full Screen | Stop schermvullende weergave |
+| Exit Picture in Picture | Stop beeld-in-beeld |
+| Faster | Sneller |
+| Favorite and player | Favoriet en speler |
+| Film in Picture in Picture, the app stays free. Again: back to the player. | Film in beeld-in-beeld, de app blijft vrij. Nog een keer: terug naar de speler. |
+| Fit or Fill | Passend of Vullen |
+| Fit or fill the screen | Beeld passend maken of vullen |
+| Forward 10 Seconds | 10 seconden vooruit |
+| From the categories to the titles and back | Van de categorieën naar de titels en terug |
+| Full screen on or off. Esc leaves it first. | Schermvullend aan of uit. Esc sluit het eerst af. |
+| Hide the bar, then close | Balk verbergen, dan sluiten |
+| Hide the bar, then close. The channel keeps playing small in the TV guide. | Balk verbergen, dan sluiten. De zender speelt klein verder in de tv-gids. |
+| Home, Live TV, Movies, Series, Search | Home, Live-tv, Films, Series, Zoeken |
+| In portrait the channel list is shown below the picture. | Staand staat de zenderlijst onder het beeld. |
+| In Start Over the bar begins with Back to Live. With AVPlayer, the Apple TV's own player controls apply. | Bij ‘Vanaf begin’ begint de balk met ‘Terug naar live’. Met AVPlayer geldt de bediening van de Apple TV-speler. |
+| Jump to 0 … 90 % of a movie | Naar 0 … 90 % van een film springen |
+| Jump to a point in time | Naar een moment springen |
+| Jump to the first title with that letter | Naar de eerste titel met die letter springen |
+| Keep on Top | Altijd bovenop |
+| Keyboard (?) | Toetsenbord (?) |
+| Left / Right | Links / Rechts |
+| Live TV: list or guide | Live-tv: lijst of gids |
+| Menu with Channels and Recently Watched, also with the mouse | Menu met Zenders en Recent bekeken, ook met de muis |
+| Mini player to full screen | Minispeler naar volledig scherm |
+| Mini player while you browse the TV guide | Minispeler terwijl je door de tv-gids bladert |
+| Move it to another corner | Naar een andere hoek verplaatsen |
+| Move the selection in grids, bands, lists and the guide | Selectie verplaatsen in rasters, banden, lijsten en de gids |
+| New window, or the selected title in a window of its own | Nieuw venster, of de gekozen titel in een eigen venster |
+| Next Audio Track (A) | Volgend audiospoor (A) |
+| Next Episode, once the credits start | Volgende aflevering, zodra de aftiteling begint |
+| Next or previous episode, player. In Start Over: Back to Live. | Volgende of vorige aflevering, speler. Bij ‘Vanaf begin’: Terug naar live. |
+| Next subtitles (after the last: off), next audio track | Volgende ondertitels (na de laatste: uit), volgend audiospoor |
+| Next Subtitles (C) | Volgende ondertitels (C) |
+| Not Available | Niet beschikbaar |
+| On iPad and Mac with a keyboard. | Op iPad en Mac met een toetsenbord. |
+| On iPad and Mac with a keyboard. With VoiceOver, the picture's actions do what the gestures do. | Op iPad en Mac met een toetsenbord. Met VoiceOver doen de acties van het beeld wat de gebaren doen. |
+| Open in New Window | Open in nieuw venster |
+| Open the title, or play the channel | Titel openen of zender afspelen |
+| Options | Opties |
+| Pages | Pagina’s |
+| Pause or play | Pauzeren of afspelen |
+| Pause or play a movie, an episode or Start Over | Film, aflevering of ‘Vanaf begin’ pauzeren of afspelen |
+| Pinch | Knijpen |
+| Play right away | Direct afspelen |
+| Previous or next channel with zapping on. Otherwise Up shows the bar. | Vorige of volgende zender als zappen aan staat. Anders toont omhoog de balk. |
+| Previous or next channel, always | Vorige of volgende zender, altijd |
+| Previous or next channel, when zapping is turned on | Vorige of volgende zender, als zappen aan staat |
+| Previous or next episode | Vorige of volgende aflevering |
+| Quick look at the selection. On a detail page: scroll. | Snelle weergave van de selectie. Op een detailpagina: scrollen. |
+| Recently watched channels | Recent bekeken zenders |
+| Refresh the catalog | Catalogus vernieuwen |
+| Refreshing Catalog… | Catalogus vernieuwen… |
+| Return | Return |
+| Right | Rechts |
+| Sections | Onderdelen |
+| Show or hide the controls | Bediening tonen of verbergen |
+| Show or hide the controls, or Next Episode | Bediening tonen of verbergen, of ‘Volgende aflevering’ |
+| Show the bar: Start Over, subtitles, audio, picture format | Balk tonen: Vanaf begin, ondertitels, audio, beeldformaat |
+| Show the bar: subtitles, audio, speed, picture format | Balk tonen: ondertitels, audio, snelheid, beeldformaat |
+| Show the channel and program. Live TV doesn't pause. | Zender en programma tonen. Live-tv pauzeert niet. |
+| Show these keys in the player | Deze toetsen in de speler tonen |
+| Show these keys. In the player: the player's keys. | Deze toetsen tonen. In de speler: die van de speler. |
+| Skip a minute in movies and Start Over | Een minuut springen in films en ‘Vanaf begin’ |
+| Skip back or forward | Terug- of vooruitspringen |
+| Skip back or forward by the skip interval | Met het overslaginterval terug- of vooruitspringen |
+| Slower | Langzamer |
+| Slower or faster (on US keyboards also [ and ]) | Langzamer of sneller (op Amerikaanse toetsenborden ook [ en ]) |
+| Sound off or on | Geluid uit of aan |
+| Sound On | Geluid aan |
+| Space | Spatie |
+| Space / K | Spatie / K |
+| Start Over, or Back to Live | Vanaf begin, of terug naar live |
+| Stop playback | Afspelen stoppen |
+| Subtitle Delay | Ondertitelvertraging |
+| Swipe down | Omlaag vegen |
+| Swipe in from the left edge | Vanaf de linkerrand vegen |
+| Swipe in from the right edge | Vanaf de rechterrand vegen |
+| Swipe on the touch surface | Vegen over het aanraakoppervlak |
+| Tab | Tab |
+| Tap | Tikken |
+| The current program from its start. Back to Live returns. | Het huidige programma vanaf het begin. ‘Terug naar live’ keert terug. |
+| Up / Down | Omhoog / Omlaag |
+| Watchlist or favorite, watched on or off | Kijklijst of favoriet, bekeken aan of uit |
+| While paused, pick a point in time. Click to jump there. | Kies tijdens pauze een moment. Klik om erheen te springen. |
+| Without Picture in Picture (VLC): the Mini Player window, the app stays free. Again: back to the player. | Zonder beeld-in-beeld (VLC): het minispelervenster, de app blijft vrij. Nogmaals: terug naar de speler. |
+| ⌘Return | ⌘Return |

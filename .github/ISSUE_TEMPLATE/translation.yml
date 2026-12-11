@@ -19,6 +19,7 @@ body:
         - Portuguese, Brazil (pt-BR)
         - Portuguese, Portugal (pt-PT)
         - Dutch (nl)
+        - Polish (pl)
         - Other (name it below)
     validations:
       required: true

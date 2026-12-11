@@ -1,6 +1,6 @@
 # Translations: de
 
-All texts of the app with their translation, by part of the app — 1006 of 1006 translated.
+All texts of the app with their translation, by part of the app — 1158 of 1158 translated.
 
 To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/new?template=translation.yml) or edit [`de.json`](de.json) — this table is generated from it. Fixed terms: [glossary](../glossary.md).
 
@@ -10,19 +10,20 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 
 - [Welcome and setup](#welcome-and-setup) (56)
 - [Home](#home) (16)
-- [Live TV and TV guide](#live-tv-and-tv-guide) (30)
-- [Player](#player) (45)
-- [Catch-up](#catch-up) (38)
-- [Movies and series](#movies-and-series) (150)
+- [Live TV and TV guide](#live-tv-and-tv-guide) (29)
+- [Player](#player) (54)
+- [Catch-up](#catch-up) (39)
+- [Movies and series](#movies-and-series) (162)
 - [Search](#search) (14)
-- [Matching with TMDB](#matching-with-tmdb) (104)
-- [Settings: sources](#settings-sources) (92)
-- [Settings: playback and subtitles](#settings-playback-and-subtitles) (26)
+- [Matching with TMDB](#matching-with-tmdb) (105)
+- [Settings: sources](#settings-sources) (95)
+- [Settings: playback and subtitles](#settings-playback-and-subtitles) (25)
 - [Settings: categories and PIN](#settings-categories-and-pin) (57)
 - [Settings: TMDB, Simkl and MDBList](#settings-tmdb-simkl-and-mdblist) (89)
 - [Settings: iCloud and backup](#settings-icloud-and-backup) (26)
 - [Manage in Browser](#manage-in-browser) (65)
-- [Settings: general and about](#settings-general-and-about) (194)
+- [Settings: general and about](#settings-general-and-about) (205)
+- [Other texts](#other-texts) (114)
 
 ## Welcome and setup
 
@@ -135,7 +136,6 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Show as Guide | Als Guide zeigen |
 | Show as List | Als Liste zeigen |
 | Sport | Sport |
-| Start Over | Von vorne |
 | Swipe a channel to the right to add it. | Wische einen Sender nach rechts, um ihn hinzuzufügen. |
 | This category is locked | Diese Kategorie ist gesperrt |
 | Up Next | Danach |
@@ -146,10 +146,12 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | English | de |
 |---|---|
 | ‹1› Channels | ‹1› Sender |
+| Added to Favorites | Zu Favoriten hinzugefügt |
 | Audio | Ton |
 | Audio Description | Audiodeskription |
 | Audio plays, but AVPlayer cannot display the video format of this stream. Play it with another player. | Der Ton läuft, aber AVPlayer kann das Videoformat dieses Streams nicht anzeigen. Spiele ihn mit einem anderen Player ab. |
-| Back 10 Seconds | 10 Sekunden zurück |
+| Back (←) | Zurück (←) |
+| Back 1 Minute | 1 Minute zurück |
 | Back to Live | Zurück zu Live |
 | Channels | Sender |
 | Close | Schließen |
@@ -158,10 +160,14 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Default | Standard |
 | Forced | Erzwungen |
 | Forward | Vor |
-| Forward 10 Seconds | 10 Sekunden vor |
+| Forward (→) | Vor (→) |
+| Forward 1 Minute | 1 Minute vor |
+| Keyboard | Tastatur |
 | LIVE | LIVE |
 | Live | Live |
 | Live −‹1› | Live −‹1› |
+| Mini Player | Mini-Player |
+| Mini Player (⌥⌘M) | Mini-Player (⌥⌘M) |
 | Next Channel | Nächster Sender |
 | Next Episode | Nächste Folge |
 | Next: ‹1› ‹2› | Danach: ‹1› ‹2› |
@@ -169,17 +175,20 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | No Programme Info | Keine Sendungsinfo |
 | No stream URL could be built for this title. Try signing in again. | Für diesen Titel ließ sich keine Stream-URL bilden. Melde dich erneut an. |
 | Normal | Normal |
-| Options | Optionen |
 | Other Version | Andere Version |
 | Pause | Pause |
 | Picture Format | Bildformat |
+| Picture in Picture | Bild-in-Bild |
+| Picture in Picture (⌥⌘P) | Bild-in-Bild (⌥⌘P) |
 | Play with ‹1› | Mit ‹1› abspielen |
 | Play/Pause | Wiedergabe/Pause |
 | Playback Speed | Wiedergabetempo |
 | Player | Player |
 | Previous Channel | Vorheriger Sender |
 | Previous Episode | Vorherige Folge |
-| Subtitles | Untertitel |
+| Removed from Favorites | Aus Favoriten entfernt |
+| Show Controls | Bedienelemente einblenden |
+| Sound Off | Ton aus |
 | This stream could not be played. | Dieser Stream konnte nicht abgespielt werden. |
 | This stream could not be played. It may be offline or use an unsupported format. | Dieser Stream konnte nicht abgespielt werden. Er ist vielleicht offline oder nutzt ein nicht unterstütztes Format. |
 | This title is provided as .‹1›, which AVPlayer cannot decode. Play it with another player. | Dieser Titel liegt als .‹1› vor, das AVPlayer nicht dekodieren kann. Spiele ihn mit einem anderen Player ab. |
@@ -195,6 +204,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 
 | English | de |
 |---|---|
+| ‹1› · ‹2› min | ‹1› · ‹2› Min. |
 | ‹1› airings | ‹1› Ausstrahlungen |
 | ‹1› more days | noch ‹1› Tage |
 | ‹1› more hours | noch ‹1› Stunden |
@@ -241,6 +251,8 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 |  of ‹1› |  von ‹1› |
 | ‹1› votes | ‹1› Stimmen |
 | ‹1› · ‹2› — other episode list | ‹1› · ‹2› – andere Folgenliste |
+| ‹1› · ‹2› Versions, Different Lengths | ‹1› · ‹2› Fassungen, verschieden lang |
+| ‹1› · Also as Double Episode | ‹1› · auch als Doppelfolge |
 | ‹1› · Season ‹2›, Episode ‹3› | ‹1› · Staffel ‹2›, Folge ‹3› |
 | ‹1› episodes | ‹1› Folgen |
 | ‹1› Mbit/s | ‹1› Mbit/s |
@@ -268,9 +280,13 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Could Not Load | Laden fehlgeschlagen |
 | Country | Land |
 | Created by ‹1› | Erfunden von ‹1› |
+| Default Version | Standardfassung |
 | Details | Details |
+| Different Length | Andere Länge |
 | Directed by ‹1› | Regie: ‹1› |
 | Documentary | Dokumentation |
+| Double Episode | Doppelfolge |
+| Double Episode ‹1›–‹2› | Doppelfolge ‹1›–‹2› |
 | Edit Info | Info bearbeiten |
 | Ended | Beendet |
 | EPISODE ‹1› | FOLGE ‹1› |
@@ -285,6 +301,8 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Filter Movies | Filme filtern |
 | Filter Series | Serien filtern |
 | First aired | Erstausstrahlung |
+| Guest | Gast |
+| Guest · ‹1› | Gast · ‹1› |
 | High | Hoch |
 | IDs | IDs |
 | IMDb ID | IMDb-ID |
@@ -333,6 +351,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Play from ‹1› | Von ‹1› abspielen |
 | Play from the Start | Von Anfang an abspielen |
 | Play S‹1› E‹2› | S‹1› F‹2› abspielen |
+| Play “‹1›” | „‹1›“ abspielen |
 | Provided as .‹1› — AVPlayer cannot decode this format. Choose VLC in Settings → Playback. | Als .‹1› geliefert – AVPlayer kann dieses Format nicht dekodieren. Wähle VLC unter Einstellungen → Wiedergabe. |
 | Provider rating | Bewertung des Anbieters |
 | Ratings | Bewertungen |
@@ -363,7 +382,9 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Source | Quelle |
 | SPECIAL ‹1› | SPECIAL ‹1› |
 | Specials | Specials |
+| Start Over | Von vorne |
 | Talk show | Talkshow |
+| The cast could not be loaded. | Die Besetzung konnte nicht geladen werden. |
 | The episode list could not be loaded. Check your connection and try again. | Die Folgenliste konnte nicht geladen werden. Prüfe deine Verbindung und versuche es erneut. |
 | The movie list could not be loaded. Check your connection and try again. | Die Filmliste konnte nicht geladen werden. Prüfe deine Verbindung und versuche es erneut. |
 | The series list could not be loaded. Check your connection and try again. | Die Serienliste konnte nicht geladen werden. Prüfe deine Verbindung und versuche es erneut. |
@@ -374,18 +395,19 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | This title cannot be played. | Dieser Titel lässt sich nicht abspielen. |
 | title.kind.series | Serie |
 | TMDB ID | TMDB-ID |
+| TMDB lists no cast for this episode. | TMDB nennt für diese Folge keine Besetzung. |
 | TMDB rating | TMDB-Bewertung |
 | Try Again | Erneut versuchen |
 | Type | Art |
 | Version | Version |
-| Version ‹1› | Version ‹1› |
-| Version ‹1› | Version ‹1› |
 | Video | Video |
 | Watched | Gesehen |
 | Watched ‹1› | Gesehen ‹1› |
 | Watchlist | Merkliste |
 | Watchlist Only | Nur Merkliste |
 | With ‹1› | Mit ‹1› |
+| With a TMDB key, the cast of the episode appears here. | Mit einem TMDB-Schlüssel steht hier die Besetzung der Folge. |
+| Written by ‹1› | Drehbuch: ‹1› |
 | Your Progress | Dein Fortschritt |
 | Your provider sends no further details for this title. | Dein Anbieter liefert zu diesem Titel keine weiteren Angaben. |
 
@@ -426,6 +448,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Background | Hintergrund |
 | Change Match | Zuordnung ändern |
 | Chosen by You | Von dir gewählt |
+| Device Language | Gerätesprache |
 | English | Englisch |
 | Every title without a TMDB entry, as fast as TMDB allows. Your providers get at most two requests at a time. What is matched stays when you stop. | Jeder Titel ohne TMDB-Eintrag, so schnell TMDB es erlaubt. Deine Anbieter bekommen höchstens zwei Anfragen gleichzeitig. Was zugeordnet ist, bleibt beim Stoppen erhalten. |
 | Film on TMDB | Film auf TMDB |
@@ -558,11 +581,13 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | No playlist URL is stored. | Es ist keine Playlist-URL gespeichert. |
 | Not set · from the playlist, if it names one | Nicht gesetzt · aus der Playlist, falls sie einen nennt |
 | Not signed in. | Nicht angemeldet. |
+| Not updated: ‹1› | Nicht aktualisiert: ‹1› |
 | Offline | Offline |
 | Password | Passwort |
 | Playlist URLs | Playlist-URLs |
 | Please enter a valid server URL, e.g. http://example.com:8080 | Gib eine gültige Server-URL ein, z. B. http://example.com:8080 |
 | Recommended: ‹1›, as this guide reaches about ‹2› days ahead. | Empfohlen: ‹1›, da dieser Guide etwa ‹2› Tage vorausreicht. |
+| Refresh Catalog | Katalog aktualisieren |
 | Refresh TV Guide Now | TV-Guide jetzt aktualisieren |
 | Remove ‹1›? | ‹1› entfernen? |
 | Remove Source | Quelle entfernen |
@@ -608,6 +633,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | TV Guide Refresh | TV-Guide-Aktualisierung |
 | TV Guide URL: the address of an XMLTV programme guide from your provider, often ending in .xml or .xml.gz. Leave it empty if your playlist already includes a guide — vioKoni then uses that one. Tip: the input also appears on your iPhone, where you can paste it. | TV-Guide-URL: die Adresse eines XMLTV-Programmführers deines Anbieters, oft mit der Endung .xml oder .xml.gz. Lass sie leer, wenn deine Playlist schon einen Guide enthält – vioKoni nutzt dann diesen. Tipp: Die Eingabe erscheint auch auf deinem iPhone, wo du sie einfügen kannst. |
 | Unlimited | Unbegrenzt |
+| Updated | Aktualisiert |
 | Updated ‹1› | Aktualisiert ‹1› |
 | Username | Benutzername |
 | Username or password is incorrect. | Benutzername oder Passwort ist falsch. |
@@ -643,7 +669,6 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Turn hardware decoding off only for a black or garbled picture. Matching (AetherEngine) also needs “Match Content” in the Apple TV settings. | Schalte die Hardware-Dekodierung nur bei schwarzem oder gestörtem Bild aus. Die Anpassung (AetherEngine) braucht außerdem „Inhalt anpassen“ in den Apple-TV-Einstellungen. |
 | White | Weiß |
 | Yellow | Gelb |
-| Zap Channels With Up/Down | Sender mit Hoch/Runter wechseln |
 
 ## Settings: categories and PIN
 
@@ -928,13 +953,14 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Acknowledgements | Danksagungen |
 | Add M3U Playlist | M3U-Playlist hinzufügen |
 | Add Xtream Codes Account | Xtream-Codes-Konto hinzufügen |
+| Advanced | Erweitert |
 | All matched | Alle zugeordnet |
 | All Watched Series | Alle gesehenen Serien |
 | Already running | Läuft bereits |
 | API Key | API-Schlüssel |
 | App | App |
 | Appearance | Erscheinungsbild |
-| Apple's own player. Cannot play MKV and some live streams. | Apples eigener Player. Spielt kein MKV und manche Livestreams nicht. |
+| Apple's own player: only MP4 and HLS, no MKV. Uses the least power, good for AirPlay. | Apples eigener Player: nur MP4 und HLS, kein MKV. Braucht am wenigsten Strom, gut für AirPlay. |
 | Audio & Subtitles | Ton & Untertitel |
 | Audio Language | Tonsprache |
 | Blue | Blau |
@@ -954,10 +980,10 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Content Notice | Inhaltshinweis |
 | Continue | Weiter |
 | Continue Watching | Weiterschauen |
+| Controls | Bedienung |
 | Deinterlacing | Deinterlacing |
 | Delete the watch history for every source? | Wiedergabeverlauf für alle Quellen löschen? |
 | Delete Watch History | Wiedergabeverlauf löschen |
-| Device Language | Gerätesprache |
 | Device Language (‹1›) | Gerätesprache (‹1›) |
 | Element Size | Elementgröße |
 | Enter PIN to Manage Sources | PIN eingeben, um Quellen zu verwalten |
@@ -966,7 +992,8 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Fill (crop edges) | Füllen (Ränder abschneiden) |
 | Fills the screen and crops the edges. | Füllt den Bildschirm und schneidet die Ränder ab. |
 | Fills the screen and distorts the picture. | Füllt den Bildschirm und verzerrt das Bild. |
-| Fit (black bars) | Einpassen (schwarze Balken) |
+| Fills the screen when little of the picture would be cut off, otherwise keeps the whole picture. | Füllt den Bildschirm, wenn nur wenig vom Bild abgeschnitten würde, sonst bleibt das ganze Bild sichtbar. |
+| Fit (black bars) | Anpassen (schwarze Balken) |
 | For AetherEngine and AVPlayer. VLC always plays live TV as MPEG-TS. | Für AetherEngine und AVPlayer. VLC spielt Live-TV immer als MPEG-TS. |
 | From the provider ‹1› · found automatically ‹2› · matched by you ‹3› | Vom Anbieter ‹1› · automatisch gefunden ‹2› · von dir zugeordnet ‹3› |
 | Green | Grün |
@@ -978,8 +1005,10 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | If a title fails, the player offers the other players. | Scheitert ein Titel, bietet der Player die anderen Player an. |
 | Installed | Installiert |
 | Interface | Oberfläche |
-| Keep the buffer small for quick zapping. | Halte den Puffer klein für schnelles Umschalten. |
+| Keep the buffer small for quick zapping. Up/Down are the arrow keys of a keyboard. | Halte den Puffer klein für schnelles Umschalten. Hoch/Runter sind die Pfeiltasten einer Tastatur. |
+| Keep the buffer small for quick zapping. With the switch on, ↑ and ↓ change the channel; ⌘↑ and ⌘↓ always do. | Halte den Puffer klein für schnelles Umschalten. Mit dem Schalter wechseln ↑ und ↓ den Sender, ⌘↑ und ⌘↓ immer. |
 | Keeps the whole picture, with black bars where needed. | Zeigt das ganze Bild, bei Bedarf mit schwarzen Balken. |
+| Language | Sprache |
 | Large (6 s) | Groß (6 s) |
 | Large pictures with the title, the lists one after the other. | Große Bilder mit Titel, die Listen nacheinander. |
 | Large — easier to read | Groß – leichter lesbar |
@@ -1001,7 +1030,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | MDBList rejected this key. Nothing was changed. | MDBList hat diesen Schlüssel abgelehnt. Es wurde nichts geändert. |
 | Medium (3 s) | Mittel (3 s) |
 | Merged Across Sources | Quellenübergreifend zusammengeführt |
-| MKV and TS through Apple's video pipeline, with HDR and Dolby Vision. | MKV und TS über Apples Video-Pipeline, mit HDR und Dolby Vision. |
+| MKV and TS through Apple's video pipeline, with HDR and Dolby Vision. The default. | MKV und TS über Apples Video-Pipeline, mit HDR und Dolby Vision. Die Voreinstellung. |
 | Move Down | Nach unten |
 | Move to Top | Ganz nach oben |
 | Move Up | Nach oben |
@@ -1015,7 +1044,6 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | None | Keine |
 | Not on TMDB | Nicht auf TMDB |
 | Not Set | Nicht gesetzt |
-| Not updated: ‹1› | Nicht aktualisiert: ‹1› |
 | Off | Aus |
 | On | An |
 | One row of posters per list. | Eine Posterreihe pro Liste. |
@@ -1030,7 +1058,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Play Next Episode Automatically | Nächste Folge automatisch abspielen |
 | Playback | Wiedergabe |
 | Player Default | Player-Standard |
-| Plays almost every format (MKV, TS, AVI). The default. | Spielt fast jedes Format (MKV, TS, AVI). Die Voreinstellung. |
+| Plays almost every format (MKV, TS, AVI). | Spielt fast jedes Format (MKV, TS, AVI). |
 | Posters | Poster |
 | Purple | Lila |
 | Re-link Library | Mediathek neu verknüpfen |
@@ -1044,11 +1072,13 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Reset App deletes all settings, lists and stored keys on this Apple TV. | „App zurücksetzen“ löscht alle Einstellungen, Listen und gespeicherten Schlüssel auf diesem Apple TV. |
 | Reset App deletes all settings, lists and stored keys on this device. | „App zurücksetzen“ löscht alle Einstellungen, Listen und gespeicherten Schlüssel auf diesem Gerät. |
 | Reset the app? | App zurücksetzen? |
+| Restart vioKoni | vioKoni neu starten |
 | Rows switched off don't show on the catch-up page. Long-press a title there to move it to another row. | Ausgeschaltete Reihen erscheinen nicht auf der Catch-up-Seite. Drücke dort lange auf einen Titel, um ihn in eine andere Reihe zu verschieben. |
 | Scan the code to open the source of exactly this version. | Scanne den Code, um den Quellcode genau dieser Version zu öffnen. |
 | Select Opens Fullscreen Immediately | Auswählen öffnet sofort das Vollbild |
 | Settings | Einstellungen |
 | Settings → Accessibility → Subtitles & Captioning | Einstellungen → Bedienungshilfen → Untertitel |
+| Settings… | Einstellungen … |
 | Show All Channels | „Alle Sender“ zeigen |
 | Show EPG Info Card | EPG-Infokarte zeigen |
 | Show Favorites | Favoriten zeigen |
@@ -1066,6 +1096,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Stretch | Strecken |
 | Style | Stil |
 | Subtitle Style | Untertitelstil |
+| Subtitles | Untertitel |
 | Switch on another source before removing the last one. | Schalte eine andere Quelle ein, bevor du die letzte entfernst. |
 | Tap a channel to show it in the TV guide again. Hiding acts on every source that has the channel. | Tippe auf einen Sender, um ihn wieder im TV-Guide zu zeigen. Das Ausblenden gilt für jede Quelle, die den Sender hat. |
 | Tap a title to show it on the catch-up page again, with all its repeats. | Tippe auf einen Titel, um ihn samt allen Wiederholungen wieder auf der Catch-up-Seite zu zeigen. |
@@ -1073,12 +1104,15 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | The API key from mdblist.com → Preferences → API. | Der API-Schlüssel von mdblist.com → Preferences → API. |
 | The buffer applies to VLC and AVPlayer. AetherEngine manages its own. Without the next episode starting automatically, the player closes at the end. | Der Puffer gilt für VLC und AVPlayer. AetherEngine regelt seinen eigenen. Ohne automatischen Start der nächsten Folge schließt der Player am Ende. |
 | The key could not be stored on this device. | Der Schlüssel konnte auf diesem Gerät nicht gespeichert werden. |
+| The language and the start tab apply from the next launch. The color marks the focus in the TV guide. | Sprache und Start-Tab gelten ab dem nächsten Start. Die Farbe markiert den Fokus im TV-Guide. |
+| The language of vioKoni is set in System Settings under General → Language & Region → Applications. | Die Sprache von vioKoni stellst du in den Systemeinstellungen unter Allgemein → Sprache & Region → Apps ein. |
+| The language of vioKoni is set in the iOS Settings under vioKoni → Language. | Die Sprache von vioKoni stellst du in den iOS-Einstellungen unter vioKoni → Sprache ein. |
+| The new language shows after vioKoni restarts: press the TV button twice, swipe vioKoni up to close it, and open it again. | Die neue Sprache erscheint nach einem Neustart von vioKoni: Drücke zweimal die TV-Taste, schiebe vioKoni nach oben weg und öffne es wieder. |
 | The new playlist is added switched off. Switch it on in the list. | Die neue Playlist wird ausgeschaltet hinzugefügt. Schalte sie in der Liste ein. |
 | The new source is added switched off. Switch it on in the list. | Die neue Quelle wird ausgeschaltet hinzugefügt. Schalte sie in der Liste ein. |
 | The numbers appear once the catalogs are loaded. Open Movies or Series, or wait a minute after launch. | Die Zahlen erscheinen, sobald die Kataloge geladen sind. Öffne Filme oder Serien oder warte nach dem Start eine Minute. |
 | The raw stream, for VLC and AetherEngine. | Der unveränderte Stream, für VLC und AetherEngine. |
 | The short "API Key" (32 characters) from themoviedb.org → Settings → API. The long "API Read Access Token" works too. | Der kurze „API Key“ (32 Zeichen) von themoviedb.org → Settings → API. Das lange „API Read Access Token“ funktioniert auch. |
-| The start tab applies from the next launch. The color marks the focus in the TV guide. | Der Start-Tab gilt ab dem nächsten Start. Die Farbe markiert den Fokus im TV-Guide. |
 | The Top Shelf shows what Home last loaded. Without a list, it shows the app's picture. | Top Shelf zeigt, was Home zuletzt geladen hat. Ohne Liste zeigt es das Bild der App. |
 | This cannot be undone. | Das lässt sich nicht rückgängig machen. |
 | titles have TMDB data | Titel haben TMDB-Daten |
@@ -1089,8 +1123,9 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | TMDB rejected the key. | TMDB hat den Schlüssel abgelehnt. |
 | Turn hardware decoding off only for a black or garbled picture. | Schalte die Hardware-Dekodierung nur bei schwarzem oder gestörtem Bild aus. |
 | TV Guide | TV-Guide |
-| Updated | Aktualisiert |
 | Verify Connection | Verbindung prüfen |
+| Version ‹1› | Version ‹1› |
+| Version ‹1› | Version ‹1› |
 | Very large (10 s) — for weak connections | Sehr groß (10 s) – für schwache Verbindungen |
 | vioKoni is built on open source software and uses data from services that deserve the credit. | vioKoni baut auf Open-Source-Software auf und nutzt Daten von Diensten, denen der Dank gebührt. |
 | vioKoni is built on open source software and uses data from services that deserve the credit. Select an entry to read it in full. | vioKoni baut auf Open-Source-Software auf und nutzt Daten von Diensten, denen der Dank gebührt. Wähle einen Eintrag, um ihn vollständig zu lesen. |
@@ -1100,3 +1135,123 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Without a match: ‹1› | Ohne Treffer: ‹1› |
 | Xtream Codes · Offline | Xtream Codes · Offline |
 | Your library on all your Apple devices. | Deine Mediathek auf all deinen Apple-Geräten. |
+| Zap Channels With Up/Down | Sender mit Hoch/Runter wechseln |
+
+## Other texts
+
+| English | de |
+|---|---|
+| A … Z | A … Z |
+| Audio Delay | Tonversatz |
+| Back 10 Seconds | 10 Sekunden zurück |
+| Back to full screen | Zurück ins Vollbild |
+| Back to Player | Zurück zum Player |
+| Back to Player (⌥⌘M) | Zurück zum Player (⌥⌘M) |
+| Back. From the search results to the search field (⌘F too), there: clear it. | Zurück. Aus den Suchergebnissen ins Suchfeld (auch ⌘F), dort: Text löschen. |
+| Bug fixes and improvements. | Fehlerbehebungen und Verbesserungen. |
+| Catalog Updated | Katalog aktualisiert |
+| Channel list | Senderliste |
+| Channel list of the TV guide category | Senderliste der Kategorie im TV-Guide |
+| Channel list or recently watched. In movies and Start Over: skip. | Senderliste oder zuletzt gesehen. Bei Filmen und „Von vorne“: springen. |
+| Chapter ‹1› | Kapitel ‹1› |
+| Chapters | Kapitel |
+| Click | Klicken |
+| Click and hold | Klicken und halten |
+| Click on the playing channel | Klick auf den laufenden Sender |
+| Click or Up | Klicken oder Hoch |
+| Close a list, hide the controls, then the mini player. Again: stop. | Liste schließen, Bedienelemente ausblenden, dann Mini-Player. Noch einmal: beenden. |
+| Close the player | Player schließen |
+| Double-tap also skips in Start Over. | Doppeltippen springt auch bei „Von vorne“. |
+| Double-tap left or right | Links oder rechts doppeltippen |
+| Down | Runter |
+| Drag | Ziehen |
+| Drag the timeline | Zeitleiste ziehen |
+| Edit the title's info | Info des Titels bearbeiten |
+| Esc | Esc |
+| Esc · ⌘← | Esc · ⌘← |
+| Exit Full Screen | Vollbild beenden |
+| Exit Picture in Picture | Bild-in-Bild beenden |
+| Faster | Schneller |
+| Favorite and player | Favorit und Player |
+| Film in Picture in Picture, the app stays free. Again: back to the player. | Film ins Bild-in-Bild, die App bleibt frei. Noch einmal: zurück zum Player. |
+| Fit or Fill | Einpassen oder Füllen |
+| Fit or fill the screen | Bild einpassen oder füllen |
+| Forward 10 Seconds | 10 Sekunden vor |
+| From the categories to the titles and back | Von den Kategorien zu den Titeln und zurück |
+| Full screen on or off. Esc leaves it first. | Vollbild an oder aus. Esc beendet es zuerst. |
+| Hide the bar, then close | Leiste ausblenden, dann schließen |
+| Hide the bar, then close. The channel keeps playing small in the TV guide. | Leiste ausblenden, dann schließen. Der Sender läuft klein im TV-Guide weiter. |
+| Home, Live TV, Movies, Series, Search | Home, Live-TV, Filme, Serien, Suchen |
+| In portrait the channel list is shown below the picture. | Im Hochformat steht die Senderliste unter dem Bild. |
+| In Start Over the bar begins with Back to Live. With AVPlayer, the Apple TV's own player controls apply. | Bei „Von vorne“ beginnt die Leiste mit „Zurück zu Live“. Mit AVPlayer gilt die Bedienung des Apple-TV-Players. |
+| Jump to 0 … 90 % of a movie | Zu 0 … 90 % eines Films springen |
+| Jump to a point in time | Zu einer Stelle springen |
+| Jump to the first title with that letter | Zum ersten Titel mit diesem Buchstaben springen |
+| Keep on Top | Immer im Vordergrund |
+| Keyboard (?) | Tastatur (?) |
+| Left / Right | Links / Rechts |
+| Live TV: list or guide | Live-TV: Liste oder Guide |
+| Menu with Channels and Recently Watched, also with the mouse | Menü mit Sender und Zuletzt gesehen, auch mit der Maus |
+| Mini player to full screen | Mini-Player ins Vollbild |
+| Mini player while you browse the TV guide | Mini-Player, während du im TV-Guide stöberst |
+| Move it to another corner | In eine andere Ecke schieben |
+| Move the selection in grids, bands, lists and the guide | Auswahl in Rastern, Bändern, Listen und im Guide bewegen |
+| New window, or the selected title in a window of its own | Neues Fenster oder der gewählte Titel in einem eigenen Fenster |
+| Next Audio Track (A) | Nächste Tonspur (A) |
+| Next Episode, once the credits start | Nächste Folge, sobald der Abspann beginnt |
+| Next or previous episode, player. In Start Over: Back to Live. | Nächste oder vorherige Folge, Player. In „Von vorne“: Zurück zu Live. |
+| Next subtitles (after the last: off), next audio track | Nächste Untertitel (nach den letzten: aus), nächste Tonspur |
+| Next Subtitles (C) | Nächste Untertitel (C) |
+| Not Available | Nicht verfügbar |
+| On iPad and Mac with a keyboard. | Am iPad und Mac mit Tastatur. |
+| On iPad and Mac with a keyboard. With VoiceOver, the picture's actions do what the gestures do. | Am iPad und Mac mit Tastatur. Mit VoiceOver erledigen die Aktionen des Bildes, was die Gesten tun. |
+| Open in New Window | In neuem Fenster öffnen |
+| Open the title, or play the channel | Titel öffnen oder Sender abspielen |
+| Options | Optionen |
+| Pages | Seiten |
+| Pause or play | Pause oder Wiedergabe |
+| Pause or play a movie, an episode or Start Over | Film, Folge oder „Von vorne“ pausieren oder abspielen |
+| Pinch | Zwei Finger zusammenziehen |
+| Play right away | Sofort abspielen |
+| Previous or next channel with zapping on. Otherwise Up shows the bar. | Vorheriger oder nächster Sender, wenn Umschalten an ist. Sonst zeigt Hoch die Leiste. |
+| Previous or next channel, always | Vorheriger oder nächster Sender, immer |
+| Previous or next channel, when zapping is turned on | Vorheriger oder nächster Sender, wenn Zappen eingeschaltet ist |
+| Previous or next episode | Vorherige oder nächste Folge |
+| Quick look at the selection. On a detail page: scroll. | Kurzinfo zur Auswahl. Auf einer Detailseite: scrollen. |
+| Recently watched channels | Zuletzt gesehene Sender |
+| Refresh the catalog | Katalog aktualisieren |
+| Refreshing Catalog… | Katalog wird aktualisiert … |
+| Return | Return |
+| Right | Rechts |
+| Sections | Bereiche |
+| Show or hide the controls | Bedienelemente ein- oder ausblenden |
+| Show or hide the controls, or Next Episode | Bedienelemente ein- oder ausblenden oder „Nächste Folge“ |
+| Show the bar: Start Over, subtitles, audio, picture format | Leiste einblenden: Von vorne, Untertitel, Ton, Bildformat |
+| Show the bar: subtitles, audio, speed, picture format | Leiste einblenden: Untertitel, Ton, Tempo, Bildformat |
+| Show the channel and program. Live TV doesn't pause. | Sender und Sendung zeigen. Live-TV pausiert nicht. |
+| Show these keys in the player | Diese Tasten im Player zeigen |
+| Show these keys. In the player: the player's keys. | Diese Tasten zeigen. Im Player: die Tasten des Players. |
+| Skip a minute in movies and Start Over | In Filmen und „Von vorne“ eine Minute springen |
+| Skip back or forward | Zurück- oder vorspringen |
+| Skip back or forward by the skip interval | Um die Sprungweite zurück- oder vorspringen |
+| Slower | Langsamer |
+| Slower or faster (on US keyboards also [ and ]) | Langsamer oder schneller (auf US-Tastaturen auch [ und ]) |
+| Sound off or on | Ton aus oder an |
+| Sound On | Ton an |
+| Space | Leertaste |
+| Space / K | Leertaste / K |
+| Start Over, or Back to Live | Von vorne oder zurück zu Live |
+| Stop playback | Wiedergabe beenden |
+| Subtitle Delay | Untertitelversatz |
+| Swipe down | Nach unten wischen |
+| Swipe in from the left edge | Vom linken Rand hereinwischen |
+| Swipe in from the right edge | Vom rechten Rand hereinwischen |
+| Swipe on the touch surface | Auf der Touch-Fläche wischen |
+| Tab | Tab |
+| Tap | Tippen |
+| The current program from its start. Back to Live returns. | Die laufende Sendung von Anfang an. „Zurück zu Live“ kehrt zurück. |
+| Up / Down | Hoch / Runter |
+| Watchlist or favorite, watched on or off | Merkliste bzw. Favorit, gesehen an oder aus |
+| While paused, pick a point in time. Click to jump there. | In der Pause eine Stelle wählen. Klicken springt dorthin. |
+| Without Picture in Picture (VLC): the Mini Player window, the app stays free. Again: back to the player. | Ohne Bild-in-Bild (VLC): das Mini-Player-Fenster, die App bleibt frei. Noch einmal: zurück zum Player. |
+| ⌘Return | ⌘Return |
