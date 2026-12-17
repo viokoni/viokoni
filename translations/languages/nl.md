@@ -1,6 +1,6 @@
 # Translations: nl
 
-All texts of the app with their translation, by part of the app — 1158 of 1158 translated.
+All texts of the app with their translation, by part of the app — 1213 of 1213 translated.
 
 To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/new?template=translation.yml) or edit [`nl.json`](nl.json) — this table is generated from it. Fixed terms: [glossary](../glossary.md).
 
@@ -8,22 +8,22 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 
 ## Contents
 
-- [Welcome and setup](#welcome-and-setup) (56)
-- [Home](#home) (16)
+- [Welcome and setup](#welcome-and-setup) (55)
+- [Home](#home) (13)
 - [Live TV and TV guide](#live-tv-and-tv-guide) (29)
-- [Player](#player) (54)
-- [Catch-up](#catch-up) (39)
-- [Movies and series](#movies-and-series) (162)
+- [Player](#player) (53)
+- [Catch-up](#catch-up) (74)
+- [Movies and series](#movies-and-series) (160)
 - [Search](#search) (14)
-- [Matching with TMDB](#matching-with-tmdb) (105)
-- [Settings: sources](#settings-sources) (95)
+- [Matching with TMDB](#matching-with-tmdb) (104)
+- [Settings: sources](#settings-sources) (103)
 - [Settings: playback and subtitles](#settings-playback-and-subtitles) (25)
-- [Settings: categories and PIN](#settings-categories-and-pin) (57)
-- [Settings: TMDB, Simkl and MDBList](#settings-tmdb-simkl-and-mdblist) (89)
+- [Settings: categories and PIN](#settings-categories-and-pin) (56)
+- [Settings: TMDB, Simkl and MDBList](#settings-tmdb-simkl-and-mdblist) (90)
 - [Settings: iCloud and backup](#settings-icloud-and-backup) (26)
-- [Manage in Browser](#manage-in-browser) (65)
-- [Settings: general and about](#settings-general-and-about) (205)
-- [Other texts](#other-texts) (114)
+- [Manage in Browser](#manage-in-browser) (66)
+- [Settings: general and about](#settings-general-and-about) (222)
+- [Other texts](#other-texts) (116)
 
 ## Welcome and setup
 
@@ -46,7 +46,6 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Deactivate | Deactiveer |
 | I Understand — Continue | Begrepen: ga door |
 | Loading channels, movies, and series… | Zenders, films en series laden… |
-| Loading channels… | Zenders laden… |
 | Looking in iCloud… | Zoeken in iCloud… |
 | M3U Playlist | M3U-playlist |
 | Name (optional) | Naam (optioneel) |
@@ -96,14 +95,11 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | 1 Season | 1 seizoen |
 | Home | Home |
 | Movies and series from your sources show up here. | Films en series uit je bronnen verschijnen hier. |
-| New Episodes | Nieuwe afleveringen |
 | New Movies | Nieuwe films |
 | New Series | Nieuwe series |
 | Not in Recommendations | Niet in aanbevelingen |
 | Nothing Here Yet | Nog niets hier |
-| Remove | Verwijder |
 | Remove from Continue Watching | Verwijder uit Verder kijken |
-| Trending Movies | Trending films |
 | Trending Series | Trending series |
 | Up Next: S‹1› E‹2› | Hierna: S‹1› A‹2› |
 
@@ -114,21 +110,20 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | ‹1› min left | nog ‹1› min |
 | Add to Favorites | Voeg toe aan favorieten |
 | All Channels | Alle zenders |
-| Catch-up | Terugkijken |
-| Categories | Categorieën |
 | Channel ‹1› | Zender ‹1› |
 | Favorite | Favoriet |
 | Favorites | Favorieten |
 | Filter Channels | Filter zenders |
 | Full Screen | Volledig scherm |
+| Hide Category from Catch-up | Verberg categorie bij Terugkijken |
 | Hide Channel | Verberg zender |
 | Locked | Vergrendeld |
-| Move to… | Verplaats naar… |
 | No Channels | Geen zenders |
 | No channels in this group. | Geen zenders in deze groep. |
 | No Favorites | Geen favorieten |
 | No Programme Information | Geen programma-informatie |
 | Nothing Watched Yet | Nog niets bekeken |
+| Past Programmes | Eerdere programma's |
 | Playing | Speelt af |
 | Press Select on the category to enter the PIN. | Druk op Selecteer op de categorie om de pincode in te voeren. |
 | Remove from Favorites | Verwijder uit favorieten |
@@ -136,6 +131,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Show as Guide | Toon als gids |
 | Show as List | Toon als lijst |
 | Sport | Sport |
+| Start Over | Vanaf begin |
 | Swipe a channel to the right to add it. | Veeg een zender naar rechts om hem toe te voegen. |
 | This category is locked | Deze categorie is vergrendeld |
 | Up Next | Hierna |
@@ -153,7 +149,6 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Back (←) | Terug (←) |
 | Back 1 Minute | 1 minuut terug |
 | Back to Live | Terug naar live |
-| Channels | Zenders |
 | Close | Sluit |
 | Commentary | Commentaar |
 | Connection lost — reconnecting (attempt ‹1›)… | Verbinding verbroken: opnieuw verbinden (poging ‹1›)… |
@@ -204,26 +199,47 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 
 | English | nl |
 |---|---|
+| "Sendepause" and "kein Programm" are left out automatically. | ‘Sendepause’ en ‘kein Programm’ worden automatisch weggelaten. |
 | ‹1› · ‹2› min | ‹1› · ‹2› min |
 | ‹1› airings | ‹1› uitzendingen |
+| ‹1› hidden | ‹1› verborgen |
 | ‹1› more days | nog ‹1› dagen |
 | ‹1› more hours | nog ‹1› uur |
 | ‹1› titles | ‹1› titels |
 | 1 airing | 1 uitzending |
+| A channel's own switch under Sources wins. | De eigen schakelaar van een zender onder ‘Bronnen’ gaat voor. |
+| A channel's switch wins over its language. | De schakelaar van een zender gaat voor op zijn taal. |
 | Add your TMDB key in Settings to search TMDB. | Voeg je TMDB-sleutel toe in Instellingen om op TMDB te zoeken. |
-| Beta: some archives fail on the provider's server and won't play. | Bèta: sommige archieven mislukken op de server van de provider en spelen niet af. |
-| Catch-up (Beta) | Terugkijken (bèta) |
+| Applies to the channel band and the rows by kind. | Geldt voor de zenderbalk en de rijen per soort. |
+| By Kind | Op soort |
+| Categories | Categorieën |
+| Channels with Archive | Zenders met archief |
+| Days in archive: ‹1› | Dagen in archief: ‹1› |
 | Documentaries | Documentaires |
+| Films in Your Library | Films uit je bibliotheek |
+| Hide | Verbergen |
 | Hide from Catch-up | Verberg bij Terugkijken |
 | In Library | In bibliotheek |
+| In your library means TMDB matched the title to a film or series of your sources. | Uit je bibliotheek betekent dat TMDB de titel aan een film of serie uit je bronnen heeft gekoppeld. |
 | Kids | Kinderen |
+| Kinds, posters and TMDB matches found automatically are looked up again, and the archives are checked again. Your own choices stay. | Automatisch gevonden soorten, posters en TMDB-koppelingen worden opnieuw gezocht en de archieven opnieuw gecontroleerd. Je eigen keuzes blijven. |
+| Languages | Talen |
 | Latest: ‹1› on ‹2› | Laatste: ‹1› op ‹2› |
+| Mark as Placeholder | Markeren als plaatshouder |
+| Match Titles with TMDB | Titels herkennen met TMDB |
 | Match with TMDB… | Koppel met TMDB… |
 | Move to | Verplaats naar |
+| Move to… | Verplaats naar… |
 | Moved to ‹1› | Verplaatst naar ‹1› |
 | Moves the title and all its repeats. | Verplaatst de titel en al zijn herhalingen. |
 | Movie | Film |
 | News | Nieuws |
+| No Channels with Archive | Geen zenders met archief |
+| No longer in the archive | Niet meer in het archief |
+| No Longer in the Archive | Niet meer in het archief |
+| No Past Programmes | Geen eerdere programma's |
+| No Placeholders | Geen plaatshouders |
+| No placeholders. Hold Select on a programme in Catch-up to mark it. | Geen plaatshouders. Houd Selecteer ingedrukt op een programma in Terugkijken om het te markeren. |
 | No TMDB Key | Geen TMDB-sleutel |
 | Nothing found. Change the search above. | Niets gevonden. Wijzig de zoekopdracht hierboven. |
 | Nothing in the Archive Yet | Nog niets in het archief |
@@ -232,17 +248,31 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Open in Movies | Open in Films |
 | Open in Series | Open in Series |
 | Other | Overig |
+| Placeholders | Plaatshouders |
+| Play from ‹1› | Afspelen via ‹1› |
 | Programmes appear here once they have aired on a channel with catch-up. | Programma's verschijnen hier zodra ze zijn uitgezonden op een zender met terugkijken. |
 | Remove TMDB Match | Verwijder TMDB-koppeling |
+| Reset App | App opnieuw instellen |
+| Reset Detections | Herkenningen opnieuw instellen |
+| Reset Detections? | Herkenningen opnieuw instellen? |
 | Search TMDB | Zoek op TMDB |
 | Searching… | Zoeken… |
+| Series in Your Library | Series uit je bibliotheek |
+| Show Greyed | Grijs tonen |
+| Show This Source | Deze bron tonen |
 | Shows | Programma's |
+| The guide has nothing for this channel's archive yet. | De gids heeft nog niets voor het archief van deze zender. |
+| The language of a channel's programme titles and descriptions. A channel's own switch under Sources wins. | De taal van de programmatitels en -beschrijvingen van een zender. De eigen schakelaar van een zender onder Bronnen gaat voor. |
 | This programme can't be played from the archive. | Dit programma kan niet uit het archief worden afgespeeld. |
 | TMDB doesn't know these titles yet. Open one to match it, move it to a row or hide it. | TMDB kent deze titels nog niet. Open er een om hem te koppelen, naar een rij te verplaatsen of te verbergen. |
+| TMDB match removed: the programme runs ‹1›, the film ‹2›. | TMDB-koppeling verwijderd: het programma duurt ‹1›, de film ‹2›. |
 | TMDB Not Reachable | TMDB niet bereikbaar |
 | TMDB not reachable. | TMDB niet bereikbaar. |
 | To Review | Te controleren |
+| Today | Vandaag |
 | TV | Tv |
+| Unknown Language | Onbekende taal |
+| Yesterday | Gisteren |
 
 ## Movies and series
 
@@ -348,7 +378,6 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Pilot | Pilot |
 | Planned | Gepland |
 | Play | Speel af |
-| Play from ‹1› | Speel af vanaf ‹1› |
 | Play from the Start | Speel af vanaf begin |
 | Play S‹1› E‹2› | Speel S‹1› A‹2› af |
 | Play “‹1›” | ‘‹1›’ afspelen |
@@ -382,7 +411,6 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Source | Bron |
 | SPECIAL ‹1› | SPECIAL ‹1› |
 | Specials | Specials |
-| Start Over | Vanaf begin |
 | Talk show | Talkshow |
 | The cast could not be loaded. | De cast kon niet worden geladen. |
 | The episode list could not be loaded. Check your connection and try again. | De afleveringslijst kon niet worden geladen. Controleer je verbinding en probeer het opnieuw. |
@@ -489,7 +517,6 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Refresh from TMDB | Ververs via TMDB |
 | Remove Match | Verwijder koppeling |
 | Remove the match? | Koppeling verwijderen? |
-| Reset App | App opnieuw instellen |
 | Search | Zoek |
 | Search Failed | Zoeken mislukt |
 | Searching for “‹1›” | Zoeken naar “‹1›” |
@@ -547,14 +574,17 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | ‹1› fell from ‹2› to ‹3› on ‹4›. The provider may be rebuilding this section. | ‹1› daalde op ‹4› van ‹2› naar ‹3›. Misschien bouwt de provider dit onderdeel opnieuw op. |
 | ‹1› in ‹2› s | ‹1› in ‹2› s |
 | ‹1› Showing the catalog saved on this device until the provider answers again. | ‹1› Tot de provider weer antwoordt, wordt de catalogus getoond die op dit apparaat is bewaard. |
+| ‹1› added | ‹1› toegevoegd |
 | ‹1› channels | ‹1› zenders |
 | ‹1› channels · ‹2› movies · ‹3› series | ‹1› zenders · ‹2› films · ‹3› series |
 | ‹1› of ‹2› | ‹1› van ‹2› |
 | Account | Account |
 | Activate another source before deactivating this one. | Activeer eerst een andere bron voordat je deze deactiveert. |
 | Active | Actief |
+| Add | Toevoegen |
 | Add M3U Playlist… | Voeg M3U-playlist toe… |
 | Add Xtream Codes Account… | Voeg Xtream Codes-account toe… |
+| After the source's own TV guide, in this order. Each channel takes its programmes from the first file that has it. | Na de eigen tv-gids van de bron, in deze volgorde. Elke zender neemt zijn programma uit het eerste bestand dat hem bevat. |
 | Automatic (‹1›) | Automatisch (‹1›) |
 | Catalog | Catalogus |
 | Categories… | Categorieën… |
@@ -574,10 +604,13 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Leave the password empty to keep the current one. | Laat het wachtwoord leeg om het huidige te houden. |
 | Leave the password empty to keep the current one. Tip: the input also appears on your iPhone, where you can paste it. | Laat het wachtwoord leeg om het huidige te houden. Tip: het veld verschijnt ook op je iPhone, waar je het kunt plakken. |
 | Leave unchanged | Laat ongewijzigd |
+| Loading the TV guide… | Tv-gids laden… |
 | M3U playlists have live channels only. | M3U-playlists hebben alleen livezenders. |
+| More TV Guides | Meer tv-gidsen |
 | Movies… | Films… |
 | Name | Naam |
 | New sources are added inactive. Open a source to use it, check it, or remove it. Hold Select on a source to move it. | Nieuwe bronnen worden inactief toegevoegd. Open een bron om hem te gebruiken, te controleren of te verwijderen. Houd Selecteer ingedrukt op een bron om hem te verplaatsen. |
+| No guides added | Geen gidsen toegevoegd |
 | No playlist URL is stored. | Er is geen playlist-URL bewaard. |
 | Not set · from the playlist, if it names one | Niet ingesteld · uit de playlist, als die er een noemt |
 | Not signed in. | Niet ingelogd. |
@@ -630,7 +663,9 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | This source is already set up. | Deze bron is al ingesteld. |
 | Tip: the input also appears on your iPhone, where you can paste it. | Tip: het veld verschijnt ook op je iPhone, waar je het kunt plakken. |
 | Too many active connections (‹1› of ‹2›). Close another session and try again. | Te veel actieve verbindingen (‹1› van ‹2›). Sluit een andere sessie en probeer het opnieuw. |
+| TV guide loaded: ‹1› channels. | Tv-gids geladen: ‹1› zenders. |
 | TV Guide Refresh | Tv-gids verversen |
+| TV Guide URL (XMLTV) | URL van tv-gids (XMLTV) |
 | TV Guide URL: the address of an XMLTV programme guide from your provider, often ending in .xml or .xml.gz. Leave it empty if your playlist already includes a guide — vioKoni then uses that one. Tip: the input also appears on your iPhone, where you can paste it. | Tv-gids-URL: het adres van een XMLTV-programmagids van je provider, vaak eindigend op .xml of .xml.gz. Laat leeg als je playlist al een gids bevat; vioKoni gebruikt die dan. Tip: het veld verschijnt ook op je iPhone, waar je het kunt plakken. |
 | Unlimited | Onbeperkt |
 | Updated | Bijgewerkt |
@@ -691,7 +726,6 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Enter the PIN to Remove It | Voer de pincode in om hem te verwijderen |
 | Forgot the PIN? Delete the app and install it again. This removes all of its data. | Pincode vergeten? Verwijder de app en installeer hem opnieuw. Daarbij worden alle gegevens ervan gewist. |
 | Gone from the category list, Search, Home and the watchlist. | Verdwijnt uit de categorielijst, Zoeken, Home en de kijklijst. |
-| Hidden | Verborgen |
 | Hidden channels still play as a version of the same visible channel — never adult or PIN ones. | Verborgen zenders spelen nog af als versie van dezelfde zichtbare zender, nooit die voor volwassenen of met pincode. |
 | Hidden Copies as Versions | Verborgen kopieën als versies |
 | Hidden · Automatic | Verborgen · Automatisch |
@@ -777,6 +811,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Merge and Remove ‹1› | Samenvoegen en ‹1› verwijderen |
 | Merge Both | Beide samenvoegen |
 | Metadata Language | Taal van metadata |
+| New Episodes | Nieuwe afleveringen |
 | No key | Geen sleutel |
 | No request since launch | Geen verzoek sinds het starten |
 | None since launch | Geen sinds het starten |
@@ -899,6 +934,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Open the address on a computer, tablet or phone in the same network and enter the code. The server runs only while this page is open. | Open het adres op een computer, tablet of telefoon in hetzelfde netwerk en voer de code in. De server draait alleen zolang deze pagina open is. |
 | Remove: ‹1› | Verwijder: ‹1› |
 | Set a PIN on the TV first (Settings → Categories). | Stel eerst een pincode in op de tv (Instellingen → Categorieën). |
+| Show | Tonen |
 | Source added, switched off. | Bron toegevoegd, uitgeschakeld. |
 | Source order saved. | Volgorde van bronnen bewaard. |
 | Source removed. | Bron verwijderd. |
@@ -954,6 +990,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Add M3U Playlist | Voeg M3U-playlist toe |
 | Add Xtream Codes Account | Voeg Xtream Codes-account toe |
 | Advanced | Geavanceerd |
+| After the source's own TV guide, in this order. Each channel takes its programmes from the first file that has it. Hold Select on a guide to move or remove it. | Na de eigen tv-gids van de bron, in deze volgorde. Elke zender neemt zijn programma uit het eerste bestand dat hem bevat. Houd Selecteer ingedrukt op een gids om hem te verplaatsen of te verwijderen. |
 | All matched | Alles gekoppeld |
 | All Watched Series | Alle bekeken series |
 | Already running | Al bezig |
@@ -966,8 +1003,10 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Blue | Blauw |
 | Buffer | Buffer |
 | Cancel | Annuleer |
+| Catch-up | Terugkijken |
 | Catch-up Rows | Rijen bij Terugkijken |
 | Categories & PIN | Categorieën en pin |
+| Channels | Zenders |
 | Channels hidden in the TV guide show up here. | Zenders die je in de tv-gids hebt verborgen, staan hier. |
 | Check and Save | Controleer en bewaar |
 | Clear | Wis |
@@ -985,6 +1024,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Delete the watch history for every source? | Kijkgeschiedenis van alle bronnen verwijderen? |
 | Delete Watch History | Verwijder kijkgeschiedenis |
 | Device Language (‹1›) | Apparaattaal (‹1›) |
+| Drag a row to move it. Empty rows don't show on Home. | Sleep een rij om hem te verplaatsen. Lege rijen verschijnen niet op Home. |
 | Element Size | Grootte van elementen |
 | Enter PIN to Manage Sources | Voer pincode in om bronnen te beheren |
 | Enter the PIN to Reset the App | Voer de pincode in om de app opnieuw in te stellen |
@@ -999,9 +1039,14 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Green | Groen |
 | Guide (EPG grid, coming soon) | Gids (EPG-raster, binnenkort) |
 | Hardware Decoding | Hardwaredecodering |
+| Hidden | Verborgen |
 | Hidden Catch-up Titles | Verborgen titels bij Terugkijken |
 | Hidden Channels | Verborgen zenders |
+| Hidden Titles | Verborgen titels |
+| Hide All | Alles verbergen |
 | Highlight Color | Markeringskleur |
+| Hold Select on a row to move it. Empty rows don't show on Home. | Houd Selecteer ingedrukt op een rij om hem te verplaatsen. Lege rijen verschijnen niet op Home. |
+| Home Rows | Rijen op Home |
 | If a title fails, the player offers the other players. | Als een titel mislukt, biedt de speler de andere spelers aan. |
 | Installed | Geïnstalleerd |
 | Interface | Interface |
@@ -1019,6 +1064,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Lists | Lijsten |
 | Live TV | Live-tv |
 | Load Catalog for Search at Launch | Laad catalogus voor Zoeken bij het starten |
+| Loading channels… | Zenders laden… |
 | Loads the channels, movies and series of every source that is on again. Changes at your provider show up after this or the next launch. | Laadt de zenders, films en series van alle ingeschakelde bronnen opnieuw. Wijzigingen bij je provider verschijnen daarna of bij de volgende start. |
 | Long-press Select on a channel to add a favorite. Without fullscreen right away, Select first plays the channel above the guide. | Houd Selecteer ingedrukt op een zender om hem aan favorieten toe te voegen. Zonder direct volledig scherm speelt Selecteer de zender eerst boven de gids. |
 | Look | Uiterlijk |
@@ -1032,11 +1078,13 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Merged Across Sources | Samengevoegd over bronnen |
 | MKV and TS through Apple's video pipeline, with HDR and Dolby Vision. The default. | MKV en TS via de videopijplijn van Apple, met HDR en Dolby Vision. De standaard. |
 | Move Down | Omlaag |
+| Move to Bottom | Naar onderen |
 | Move to Top | Naar boven |
 | Move Up | Omhoog |
 | Movies & Series | Films en series |
 | Movies and series then show only the artwork your provider supplies. | Films en series tonen dan alleen de afbeeldingen die je provider levert. |
 | MPEG-TS for VLC and AetherEngine, HLS for AVPlayer. | MPEG-TS voor VLC en AetherEngine, HLS voor AVPlayer. |
+| Names framed with ### or *** are usually headings in the provider's list. Some providers frame event guides the same way, so nothing is hidden on its own. | Namen tussen ### of *** zijn meestal kopjes in de lijst van de aanbieder. Sommige aanbieders omlijsten eventgidsen op dezelfde manier, dus niets wordt vanzelf verborgen. |
 | No Hidden Channels | Geen verborgen zenders |
 | No Hidden Titles | Geen verborgen titels |
 | No preference | Geen voorkeur |
@@ -1065,6 +1113,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Really reset the app? | App echt opnieuw instellen? |
 | Reconnect Automatically | Automatisch opnieuw verbinden |
 | Red | Rood |
+| Remove | Verwijder |
 | Remove Key | Verwijder sleutel |
 | Remove the MDBList key? | MDBList-sleutel verwijderen? |
 | Remove the TMDB key? | TMDB-sleutel verwijderen? |
@@ -1073,13 +1122,16 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Reset App deletes all settings, lists and stored keys on this device. | ‘App opnieuw instellen’ wist alle instellingen, lijsten en bewaarde sleutels op dit apparaat. |
 | Reset the app? | App opnieuw instellen? |
 | Restart vioKoni | vioKoni opnieuw starten |
+| Rows | Rijen |
 | Rows switched off don't show on the catch-up page. Long-press a title there to move it to another row. | Uitgeschakelde rijen verschijnen niet op de pagina Terugkijken. Druk daar lang op een titel om hem naar een andere rij te verplaatsen. |
 | Scan the code to open the source of exactly this version. | Scan de code om de broncode van precies deze versie te openen. |
 | Select Opens Fullscreen Immediately | Selecteer opent direct volledig scherm |
+| Separator Channels | Scheidingszenders |
 | Settings | Instellingen |
 | Settings → Accessibility → Subtitles & Captioning | Instellingen → Toegankelijkheid → Ondertiteling |
 | Settings… | Instellingen… |
 | Show All Channels | Toon alle zenders |
+| Show Catch-up in Live TV | Terugkijken tonen bij Live-tv |
 | Show EPG Info Card | Toon EPG-infokaart |
 | Show Favorites | Toon favorieten |
 | Show Recently Watched | Toon ‘Recent bekeken’ |
@@ -1121,6 +1173,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | TMDB Data | TMDB-gegevens |
 | TMDB Key | TMDB-sleutel |
 | TMDB rejected the key. | TMDB heeft de sleutel geweigerd. |
+| Trending Movies | Trending films |
 | Turn hardware decoding off only for a black or garbled picture. | Zet hardwaredecodering alleen uit bij een zwart of vervormd beeld. |
 | TV Guide | Tv-gids |
 | Verify Connection | Controleer verbinding |
@@ -1141,6 +1194,8 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 
 | English | nl |
 |---|---|
+| ‹1› of ‹2› Rows | ‹1› van ‹2› rijen |
+| ‹1› Rows | ‹1› rijen |
 | A … Z | A … Z |
 | Audio Delay | Audiovertraging |
 | Back 10 Seconds | 10 seconden terug |

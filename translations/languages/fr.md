@@ -1,6 +1,6 @@
 # Translations: fr
 
-All texts of the app with their translation, by part of the app — 1158 of 1158 translated.
+All texts of the app with their translation, by part of the app — 1213 of 1213 translated.
 
 To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/new?template=translation.yml) or edit [`fr.json`](fr.json) — this table is generated from it. Fixed terms: [glossary](../glossary.md).
 
@@ -8,22 +8,22 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 
 ## Contents
 
-- [Welcome and setup](#welcome-and-setup) (56)
-- [Home](#home) (16)
+- [Welcome and setup](#welcome-and-setup) (55)
+- [Home](#home) (13)
 - [Live TV and TV guide](#live-tv-and-tv-guide) (29)
-- [Player](#player) (54)
-- [Catch-up](#catch-up) (39)
-- [Movies and series](#movies-and-series) (162)
+- [Player](#player) (53)
+- [Catch-up](#catch-up) (74)
+- [Movies and series](#movies-and-series) (160)
 - [Search](#search) (14)
-- [Matching with TMDB](#matching-with-tmdb) (105)
-- [Settings: sources](#settings-sources) (95)
+- [Matching with TMDB](#matching-with-tmdb) (104)
+- [Settings: sources](#settings-sources) (103)
 - [Settings: playback and subtitles](#settings-playback-and-subtitles) (25)
-- [Settings: categories and PIN](#settings-categories-and-pin) (57)
-- [Settings: TMDB, Simkl and MDBList](#settings-tmdb-simkl-and-mdblist) (89)
+- [Settings: categories and PIN](#settings-categories-and-pin) (56)
+- [Settings: TMDB, Simkl and MDBList](#settings-tmdb-simkl-and-mdblist) (90)
 - [Settings: iCloud and backup](#settings-icloud-and-backup) (26)
-- [Manage in Browser](#manage-in-browser) (65)
-- [Settings: general and about](#settings-general-and-about) (205)
-- [Other texts](#other-texts) (114)
+- [Manage in Browser](#manage-in-browser) (66)
+- [Settings: general and about](#settings-general-and-about) (222)
+- [Other texts](#other-texts) (116)
 
 ## Welcome and setup
 
@@ -46,7 +46,6 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Deactivate | Désactiver |
 | I Understand — Continue | J'ai compris — continuer |
 | Loading channels, movies, and series… | Chargement des chaînes, films et séries… |
-| Loading channels… | Chargement des chaînes… |
 | Looking in iCloud… | Recherche dans iCloud… |
 | M3U Playlist | Playlist M3U |
 | Name (optional) | Nom (facultatif) |
@@ -96,14 +95,11 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | 1 Season | 1 saison |
 | Home | Accueil |
 | Movies and series from your sources show up here. | Les films et séries de vos sources apparaissent ici. |
-| New Episodes | Nouveaux épisodes |
 | New Movies | Nouveaux films |
 | New Series | Nouvelles séries |
 | Not in Recommendations | Pas dans les recommandations |
 | Nothing Here Yet | Rien pour l'instant |
-| Remove | Supprimer |
 | Remove from Continue Watching | Retirer de « Reprendre » |
-| Trending Movies | Films tendance |
 | Trending Series | Séries tendance |
 | Up Next: S‹1› E‹2› | À suivre : S‹1› E‹2› |
 
@@ -114,21 +110,20 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | ‹1› min left | ‹1› min restantes |
 | Add to Favorites | Ajouter aux favoris |
 | All Channels | Toutes les chaînes |
-| Catch-up | Replay |
-| Categories | Catégories |
 | Channel ‹1› | Chaîne ‹1› |
 | Favorite | Favori |
 | Favorites | Favoris |
 | Filter Channels | Filtrer les chaînes |
 | Full Screen | Plein écran |
+| Hide Category from Catch-up | Masquer la catégorie du replay |
 | Hide Channel | Masquer la chaîne |
 | Locked | Verrouillée |
-| Move to… | Déplacer vers… |
 | No Channels | Aucune chaîne |
 | No channels in this group. | Aucune chaîne dans ce groupe. |
 | No Favorites | Aucun favori |
 | No Programme Information | Pas d'informations sur le programme |
 | Nothing Watched Yet | Rien de regardé pour l'instant |
+| Past Programmes | Émissions passées |
 | Playing | En cours |
 | Press Select on the category to enter the PIN. | Appuyez sur Sélectionner sur la catégorie pour saisir le PIN. |
 | Remove from Favorites | Retirer des favoris |
@@ -136,6 +131,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Show as Guide | Afficher en guide |
 | Show as List | Afficher en liste |
 | Sport | Sport |
+| Start Over | Depuis le début |
 | Swipe a channel to the right to add it. | Balayez une chaîne vers la droite pour l'ajouter. |
 | This category is locked | Cette catégorie est verrouillée |
 | Up Next | À suivre |
@@ -153,7 +149,6 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Back (←) | Reculer (←) |
 | Back 1 Minute | Reculer d’1 minute |
 | Back to Live | Retour au direct |
-| Channels | Chaînes |
 | Close | Fermer |
 | Commentary | Commentaire |
 | Connection lost — reconnecting (attempt ‹1›)… | Connexion perdue — reconnexion (tentative ‹1›)… |
@@ -204,26 +199,47 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 
 | English | fr |
 |---|---|
+| "Sendepause" and "kein Programm" are left out automatically. | « Sendepause » et « kein Programm » sont omis automatiquement. |
 | ‹1› · ‹2› min | ‹1› · ‹2› min |
 | ‹1› airings | ‹1› diffusions |
+| ‹1› hidden | ‹1› masquées |
 | ‹1› more days | encore ‹1› jours |
 | ‹1› more hours | encore ‹1› heures |
 | ‹1› titles | ‹1› titres |
 | 1 airing | 1 diffusion |
+| A channel's own switch under Sources wins. | L’interrupteur propre d’une chaîne sous « Sources » prime. |
+| A channel's switch wins over its language. | L'interrupteur d'une chaîne l'emporte sur sa langue. |
 | Add your TMDB key in Settings to search TMDB. | Ajoutez votre clé TMDB dans les Réglages pour rechercher sur TMDB. |
-| Beta: some archives fail on the provider's server and won't play. | Bêta : certaines archives échouent sur le serveur du fournisseur et ne se lisent pas. |
-| Catch-up (Beta) | Replay (bêta) |
+| Applies to the channel band and the rows by kind. | S'applique au bandeau des chaînes et aux rangées par genre. |
+| By Kind | Par genre |
+| Categories | Catégories |
+| Channels with Archive | Chaînes avec archives |
+| Days in archive: ‹1› | Jours d'archive : ‹1› |
 | Documentaries | Documentaires |
+| Films in Your Library | Films de ta bibliothèque |
+| Hide | Masquer |
 | Hide from Catch-up | Masquer du replay |
 | In Library | Dans la médiathèque |
+| In your library means TMDB matched the title to a film or series of your sources. | De ta bibliothèque signifie que TMDB a associé le titre à un film ou une série de tes sources. |
 | Kids | Enfants |
+| Kinds, posters and TMDB matches found automatically are looked up again, and the archives are checked again. Your own choices stay. | Les genres, affiches et associations TMDB trouvés automatiquement sont recherchés à nouveau, et les archives revérifiées. Tes propres choix restent. |
+| Languages | Langues |
 | Latest: ‹1› on ‹2› | Dernière : ‹1› sur ‹2› |
+| Mark as Placeholder | Marquer comme espace réservé |
+| Match Titles with TMDB | Reconnaître les titres avec TMDB |
 | Match with TMDB… | Associer avec TMDB… |
 | Move to | Déplacer vers |
+| Move to… | Déplacer vers… |
 | Moved to ‹1› | Déplacé vers ‹1› |
 | Moves the title and all its repeats. | Déplace le titre et toutes ses rediffusions. |
 | Movie | Film |
 | News | Actualités |
+| No Channels with Archive | Aucune chaîne avec archives |
+| No longer in the archive | N’est plus dans l’archive |
+| No Longer in the Archive | Plus dans l’archive |
+| No Past Programmes | Aucune émission passée |
+| No Placeholders | Aucun espace réservé |
+| No placeholders. Hold Select on a programme in Catch-up to mark it. | Aucun espace réservé. Maintenez Sélectionner sur une émission du replay pour la marquer. |
 | No TMDB Key | Pas de clé TMDB |
 | Nothing found. Change the search above. | Aucun résultat. Modifiez la recherche ci-dessus. |
 | Nothing in the Archive Yet | Rien dans l'archive pour l'instant |
@@ -232,17 +248,31 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Open in Movies | Ouvrir dans Films |
 | Open in Series | Ouvrir dans Séries |
 | Other | Autres |
+| Placeholders | Espaces réservés |
+| Play from ‹1› | Lire depuis ‹1› |
 | Programmes appear here once they have aired on a channel with catch-up. | Les programmes apparaissent ici une fois diffusés sur une chaîne avec replay. |
 | Remove TMDB Match | Supprimer l'association TMDB |
+| Reset App | Réinitialiser l'app |
+| Reset Detections | Réinitialiser les détections |
+| Reset Detections? | Réinitialiser les détections ? |
 | Search TMDB | Rechercher sur TMDB |
 | Searching… | Recherche… |
+| Series in Your Library | Séries de ta bibliothèque |
+| Show Greyed | Afficher en gris |
+| Show This Source | Afficher cette source |
 | Shows | Émissions |
+| The guide has nothing for this channel's archive yet. | Le guide ne contient encore rien pour les archives de cette chaîne. |
+| The language of a channel's programme titles and descriptions. A channel's own switch under Sources wins. | La langue des titres et descriptions des émissions d'une chaîne. L'interrupteur propre à une chaîne sous Sources l'emporte. |
 | This programme can't be played from the archive. | Ce programme ne peut pas être lu depuis l'archive. |
 | TMDB doesn't know these titles yet. Open one to match it, move it to a row or hide it. | TMDB ne connaît pas encore ces titres. Ouvrez-en un pour l'associer, le déplacer vers une rangée ou le masquer. |
+| TMDB match removed: the programme runs ‹1›, the film ‹2›. | Association TMDB supprimée : l’émission dure ‹1›, le film ‹2›. |
 | TMDB Not Reachable | TMDB inaccessible |
 | TMDB not reachable. | TMDB inaccessible. |
 | To Review | À vérifier |
+| Today | Aujourd'hui |
 | TV | TV |
+| Unknown Language | Langue inconnue |
+| Yesterday | Hier |
 
 ## Movies and series
 
@@ -348,7 +378,6 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Pilot | Pilote |
 | Planned | Prévue |
 | Play | Lire |
-| Play from ‹1› | Lire à partir de ‹1› |
 | Play from the Start | Lire depuis le début |
 | Play S‹1› E‹2› | Lire S‹1› É‹2› |
 | Play “‹1›” | Lire « ‹1› » |
@@ -382,7 +411,6 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Source | Source |
 | SPECIAL ‹1› | SPÉCIAL ‹1› |
 | Specials | Épisodes spéciaux |
-| Start Over | Depuis le début |
 | Talk show | Talk-show |
 | The cast could not be loaded. | Impossible de charger la distribution. |
 | The episode list could not be loaded. Check your connection and try again. | La liste des épisodes n'a pas pu être chargée. Vérifiez votre connexion et réessayez. |
@@ -489,7 +517,6 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Refresh from TMDB | Actualiser depuis TMDB |
 | Remove Match | Supprimer l'association |
 | Remove the match? | Supprimer l'association ? |
-| Reset App | Réinitialiser l'app |
 | Search | Rechercher |
 | Search Failed | Échec de la recherche |
 | Searching for “‹1›” | Recherche de « ‹1› » |
@@ -547,14 +574,17 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | ‹1› fell from ‹2› to ‹3› on ‹4›. The provider may be rebuilding this section. | ‹1› est passé de ‹2› à ‹3› le ‹4›. Le fournisseur reconstruit peut-être cette section. |
 | ‹1› in ‹2› s | ‹1› en ‹2› s |
 | ‹1› Showing the catalog saved on this device until the provider answers again. | ‹1› Le catalogue enregistré sur cet appareil est affiché jusqu'à ce que le fournisseur réponde à nouveau. |
+| ‹1› added | ‹1› ajouté(s) |
 | ‹1› channels | ‹1› chaînes |
 | ‹1› channels · ‹2› movies · ‹3› series | ‹1› chaînes · ‹2› films · ‹3› séries |
 | ‹1› of ‹2› | ‹1› sur ‹2› |
 | Account | Compte |
 | Activate another source before deactivating this one. | Activez une autre source avant de désactiver celle-ci. |
 | Active | Active |
+| Add | Ajouter |
 | Add M3U Playlist… | Ajouter une playlist M3U… |
 | Add Xtream Codes Account… | Ajouter un compte Xtream Codes… |
+| After the source's own TV guide, in this order. Each channel takes its programmes from the first file that has it. | Après le guide TV de la source, dans cet ordre. Chaque chaîne prend ses programmes dans le premier fichier qui la contient. |
 | Automatic (‹1›) | Automatique (‹1›) |
 | Catalog | Catalogue |
 | Categories… | Catégories… |
@@ -574,10 +604,13 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Leave the password empty to keep the current one. | Laissez le mot de passe vide pour conserver l'actuel. |
 | Leave the password empty to keep the current one. Tip: the input also appears on your iPhone, where you can paste it. | Laissez le mot de passe vide pour conserver l'actuel. Astuce : la saisie apparaît aussi sur votre iPhone, où vous pouvez la coller. |
 | Leave unchanged | Laisser inchangé |
+| Loading the TV guide… | Chargement du guide TV… |
 | M3U playlists have live channels only. | Les playlists M3U ne contiennent que des chaînes en direct. |
+| More TV Guides | Autres guides TV |
 | Movies… | Films… |
 | Name | Nom |
 | New sources are added inactive. Open a source to use it, check it, or remove it. Hold Select on a source to move it. | Les nouvelles sources sont ajoutées inactives. Ouvrez une source pour l'utiliser, la vérifier ou la supprimer. Maintenez Sélectionner sur une source pour la déplacer. |
+| No guides added | Aucun guide ajouté |
 | No playlist URL is stored. | Aucune URL de playlist n'est enregistrée. |
 | Not set · from the playlist, if it names one | Non défini · depuis la playlist, si elle en indique un |
 | Not signed in. | Non connecté. |
@@ -630,7 +663,9 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | This source is already set up. | Cette source est déjà configurée. |
 | Tip: the input also appears on your iPhone, where you can paste it. | Astuce : la saisie apparaît aussi sur votre iPhone, où vous pouvez la coller. |
 | Too many active connections (‹1› of ‹2›). Close another session and try again. | Trop de connexions actives (‹1› sur ‹2›). Fermez une autre session et réessayez. |
+| TV guide loaded: ‹1› channels. | Guide TV chargé : ‹1› chaînes. |
 | TV Guide Refresh | Actualisation du guide TV |
+| TV Guide URL (XMLTV) | URL du guide TV (XMLTV) |
 | TV Guide URL: the address of an XMLTV programme guide from your provider, often ending in .xml or .xml.gz. Leave it empty if your playlist already includes a guide — vioKoni then uses that one. Tip: the input also appears on your iPhone, where you can paste it. | URL du guide TV : l'adresse d'un guide des programmes XMLTV de votre fournisseur, se terminant souvent par .xml ou .xml.gz. Laissez-la vide si votre playlist contient déjà un guide — vioKoni l'utilise alors. Astuce : la saisie apparaît aussi sur votre iPhone, où vous pouvez la coller. |
 | Unlimited | Illimitées |
 | Updated | Mis à jour |
@@ -691,7 +726,6 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Enter the PIN to Remove It | Saisissez le PIN pour le supprimer |
 | Forgot the PIN? Delete the app and install it again. This removes all of its data. | PIN oublié ? Supprimez l'app et installez-la à nouveau. Toutes ses données seront effacées. |
 | Gone from the category list, Search, Home and the watchlist. | Disparaît de la liste des catégories, de la Recherche, de l'Accueil et de la liste de suivi. |
-| Hidden | Masquée |
 | Hidden channels still play as a version of the same visible channel — never adult or PIN ones. | Les chaînes masquées restent lisibles comme version de la même chaîne visible — jamais celles pour adultes ou avec PIN. |
 | Hidden Copies as Versions | Copies masquées comme versions |
 | Hidden · Automatic | Masquée · Automatique |
@@ -777,6 +811,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Merge and Remove ‹1› | Fusionner et supprimer ‹1› |
 | Merge Both | Tout fusionner |
 | Metadata Language | Langue des métadonnées |
+| New Episodes | Nouveaux épisodes |
 | No key | Pas de clé |
 | No request since launch | Aucune requête depuis le lancement |
 | None since launch | Aucune depuis le lancement |
@@ -899,6 +934,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Open the address on a computer, tablet or phone in the same network and enter the code. The server runs only while this page is open. | Ouvrez l'adresse sur un ordinateur, une tablette ou un téléphone du même réseau et saisissez le code. Le serveur ne fonctionne que tant que cette page est ouverte. |
 | Remove: ‹1› | Supprimer : ‹1› |
 | Set a PIN on the TV first (Settings → Categories). | Définissez d'abord un PIN sur le téléviseur (Réglages → Catégories). |
+| Show | Afficher |
 | Source added, switched off. | Source ajoutée, désactivée. |
 | Source order saved. | Ordre des sources enregistré. |
 | Source removed. | Source supprimée. |
@@ -954,6 +990,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Add M3U Playlist | Ajouter une playlist M3U |
 | Add Xtream Codes Account | Ajouter un compte Xtream Codes |
 | Advanced | Avancé |
+| After the source's own TV guide, in this order. Each channel takes its programmes from the first file that has it. Hold Select on a guide to move or remove it. | Après le guide TV de la source, dans cet ordre. Chaque chaîne prend ses programmes dans le premier fichier qui la contient. Maintenez Sélection sur un guide pour le déplacer ou le supprimer. |
 | All matched | Tout est associé |
 | All Watched Series | Toutes les séries vues |
 | Already running | Déjà en cours |
@@ -966,8 +1003,10 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Blue | Bleu |
 | Buffer | Mémoire tampon |
 | Cancel | Annuler |
+| Catch-up | Replay |
 | Catch-up Rows | Rangées du replay |
 | Categories & PIN | Catégories et PIN |
+| Channels | Chaînes |
 | Channels hidden in the TV guide show up here. | Les chaînes masquées dans le guide TV apparaissent ici. |
 | Check and Save | Vérifier et enregistrer |
 | Clear | Effacer |
@@ -985,6 +1024,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Delete the watch history for every source? | Supprimer l'historique de visionnage de toutes les sources ? |
 | Delete Watch History | Supprimer l'historique de visionnage |
 | Device Language (‹1›) | Langue de l'appareil (‹1›) |
+| Drag a row to move it. Empty rows don't show on Home. | Faites glisser une rangée pour la déplacer. Les rangées vides ne s'affichent pas sur l'accueil. |
 | Element Size | Taille des éléments |
 | Enter PIN to Manage Sources | Saisissez le PIN pour gérer les sources |
 | Enter the PIN to Reset the App | Saisissez le PIN pour réinitialiser l'app |
@@ -999,9 +1039,14 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Green | Vert |
 | Guide (EPG grid, coming soon) | Guide (grille EPG, bientôt disponible) |
 | Hardware Decoding | Décodage matériel |
+| Hidden | Masquée |
 | Hidden Catch-up Titles | Titres de replay masqués |
 | Hidden Channels | Chaînes masquées |
+| Hidden Titles | Titres masqués |
+| Hide All | Tout masquer |
 | Highlight Color | Couleur de mise en évidence |
+| Hold Select on a row to move it. Empty rows don't show on Home. | Maintenez Sélectionner sur une rangée pour la déplacer. Les rangées vides ne s'affichent pas sur l'accueil. |
+| Home Rows | Rangées de l'accueil |
 | If a title fails, the player offers the other players. | Si un titre échoue, le lecteur propose les autres lecteurs. |
 | Installed | Installée |
 | Interface | Interface |
@@ -1019,6 +1064,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Lists | Listes |
 | Live TV | TV en direct |
 | Load Catalog for Search at Launch | Charger le catalogue pour la recherche au lancement |
+| Loading channels… | Chargement des chaînes… |
 | Loads the channels, movies and series of every source that is on again. Changes at your provider show up after this or the next launch. | Recharge les chaînes, films et séries de toutes les sources activées. Les changements chez votre fournisseur apparaissent ensuite ou au prochain lancement. |
 | Long-press Select on a channel to add a favorite. Without fullscreen right away, Select first plays the channel above the guide. | Maintenez Sélectionner sur une chaîne pour l'ajouter aux favoris. Sans plein écran immédiat, Sélectionner lit d'abord la chaîne au-dessus du guide. |
 | Look | Aspect |
@@ -1032,11 +1078,13 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Merged Across Sources | Fusionnés entre sources |
 | MKV and TS through Apple's video pipeline, with HDR and Dolby Vision. The default. | MKV et TS via la chaîne vidéo d'Apple, avec HDR et Dolby Vision. Par défaut. |
 | Move Down | Descendre |
+| Move to Bottom | Placer en dernier |
 | Move to Top | Placer en premier |
 | Move Up | Monter |
 | Movies & Series | Films et séries |
 | Movies and series then show only the artwork your provider supplies. | Les films et séries n'affichent alors que les visuels fournis par votre fournisseur. |
 | MPEG-TS for VLC and AetherEngine, HLS for AVPlayer. | MPEG-TS pour VLC et AetherEngine, HLS pour AVPlayer. |
+| Names framed with ### or *** are usually headings in the provider's list. Some providers frame event guides the same way, so nothing is hidden on its own. | Les noms encadrés par ### ou *** sont généralement des titres dans la liste du fournisseur. Certains fournisseurs encadrent aussi leurs guides d'événements, rien n'est donc masqué automatiquement. |
 | No Hidden Channels | Aucune chaîne masquée |
 | No Hidden Titles | Aucun titre masqué |
 | No preference | Aucune préférence |
@@ -1065,6 +1113,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Really reset the app? | Vraiment réinitialiser l'app ? |
 | Reconnect Automatically | Reconnexion automatique |
 | Red | Rouge |
+| Remove | Supprimer |
 | Remove Key | Supprimer la clé |
 | Remove the MDBList key? | Supprimer la clé MDBList ? |
 | Remove the TMDB key? | Supprimer la clé TMDB ? |
@@ -1073,13 +1122,16 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Reset App deletes all settings, lists and stored keys on this device. | « Réinitialiser l'app » efface tous les réglages, listes et clés enregistrées sur cet appareil. |
 | Reset the app? | Réinitialiser l'app ? |
 | Restart vioKoni | Redémarrer vioKoni |
+| Rows | Rangées |
 | Rows switched off don't show on the catch-up page. Long-press a title there to move it to another row. | Les rangées désactivées n'apparaissent pas sur la page Replay. Faites-y un appui long sur un titre pour le déplacer vers une autre rangée. |
 | Scan the code to open the source of exactly this version. | Scannez le code pour ouvrir le code source de cette version précise. |
 | Select Opens Fullscreen Immediately | Sélectionner ouvre directement le plein écran |
+| Separator Channels | Chaînes séparatrices |
 | Settings | Réglages |
 | Settings → Accessibility → Subtitles & Captioning | Réglages → Accessibilité → Sous-titres et sous-titrage |
 | Settings… | Réglages… |
 | Show All Channels | Afficher toutes les chaînes |
+| Show Catch-up in Live TV | Afficher le replay dans TV en direct |
 | Show EPG Info Card | Afficher la fiche EPG |
 | Show Favorites | Afficher les favoris |
 | Show Recently Watched | Afficher « Vus récemment » |
@@ -1121,6 +1173,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | TMDB Data | Données TMDB |
 | TMDB Key | Clé TMDB |
 | TMDB rejected the key. | TMDB a refusé la clé. |
+| Trending Movies | Films tendance |
 | Turn hardware decoding off only for a black or garbled picture. | Désactivez le décodage matériel uniquement en cas d'image noire ou brouillée. |
 | TV Guide | Guide TV |
 | Verify Connection | Vérifier la connexion |
@@ -1141,6 +1194,8 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 
 | English | fr |
 |---|---|
+| ‹1› of ‹2› Rows | ‹1› rangées sur ‹2› |
+| ‹1› Rows | ‹1› rangées |
 | A … Z | A … Z |
 | Audio Delay | Décalage audio |
 | Back 10 Seconds | Reculer de 10 secondes |
