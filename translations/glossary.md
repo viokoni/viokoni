@@ -701,3 +701,58 @@ Address: informal **du** (*skriv inn*, *prøv*, *kilden din*), as Apple does in 
 | Edit Info | Rediger info | |
 | More Like This | Lignende | |
 | Coming soon | Kommer snart | |
+
+## Finnish (fi)
+
+Address: informal **sinä** in the imperative (*syötä*, *valitse*, *lähteesi*), as Apple does in Finnish. Sentence case everywhere, also in titles and buttons (*Jatka katsomista*). Quotation marks ”…” (both closing marks). Compounds as one word, with a hyphen after an abbreviation or a name (*TMDB-avain*, *iCloud-kirjasto*, *TV-opas*). Case endings after an abbreviation with a colon (*TMDB:hen*, *Simkl:stä*). Never put an ending directly on a placeholder (`%@`): rephrase with a noun before it (*soittimella %@*). After a number, the noun is in the partitive (*3 jaksoa*), so plural forms are one/other. Date and time come from the system format.
+
+| English | Suomi | Not |
+|---|---|---|
+| Channel | Kanava | |
+| All Channels | Kaikki kanavat | |
+| Episode | Jakso | Episodi |
+| Season | Kausi | Tuotantokausi (too long for buttons) |
+| Series | Sarja(t) | |
+| Film / Movie | Elokuva(t) | Leffa |
+| Watchlist | Katselulista | Watchlist |
+| Continue Watching | Jatka katsomista | |
+| Recently Watched | Äskettäin katsotut | |
+| Up Next | Seuraavaksi (TV) / Seuraava jakso (series) | |
+| Library | Kirjasto | Arkisto (that is the catch-up archive) |
+| Source | Lähde (soittolista/tili) | Lähdekoodi |
+| Playlist | Soittolista | Playlist |
+| Provider | Palveluntarjoaja | Tarjoaja, Provider |
+| TV Guide | TV-opas | EPG (except in technical texts) |
+| Live TV | Suora TV | Live-TV |
+| Catch-up | Jälkikatselu | Catch-up |
+| Archive (provider's) | Arkisto | |
+| Start Over | Aloita alusta | |
+| Back to Live | Takaisin suoraan | |
+| Play | Toista | Soita, Pelaa |
+| Resume | Jatka | |
+| Watched / Unwatched | Katsottu / Katsomaton | |
+| Favorites | Suosikit | |
+| Settings | Asetukset | |
+| Playback | Toisto | |
+| Player | Soitin | Player |
+| Buffer | Puskuri | |
+| Stream | Striimi | Virta |
+| Subtitles | Tekstitys | Alaotsikot |
+| Audio (track) | Ääni / Ääniraita | |
+| Picture Format | Kuvan muoto | |
+| Zapping / switch channels | Kanavan vaihto | Zappailu |
+| Match (with TMDB) | Yhdistä / Yhdistetty | Mätsää |
+| Sync (Simkl, iCloud) | Synkronoi / Synkronointi | |
+| Hidden / Hide | Piilotettu / Piilota | |
+| Version (of a title) | Versio | |
+| Key (API key) | Avain / API-avain | |
+| Backup | Varmuuskopio | Backup |
+| Credentials / Sign-in | Kirjautumistiedot / Kirjaudu sisään | Login |
+| Save | Tallenna | |
+| Select (remote button) | Valitse | OK |
+| Long press / Hold Select | paina pitkään / pidä Valitse painettuna | |
+| PIN | PIN-koodi | |
+| Home | Koti | |
+| Edit Info | Muokkaa tietoja | |
+| More Like This | Samankaltaisia | |
+| Coming soon | Tulossa pian | |
