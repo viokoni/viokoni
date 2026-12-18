@@ -22,6 +22,7 @@ body:
         - Polish (pl)
         - Turkish (tr)
         - Swedish (sv)
+        - Czech (cs)
         - Other (name it below)
     validations:
       required: true

@@ -538,3 +538,57 @@ Address: informal **du** (*ange*, *försök*, *din källa*), as Apple does in Sw
 | Edit Info | Redigera info | |
 | More Like This | Liknande | |
 | Coming soon | Kommer snart | |
+
+## Czech (cs)
+
+Address: informal **ty** (*zadej*, *zkus*, *tvůj zdroj*), as Apple does in Czech. Sentence case everywhere, also in titles and buttons (*Pokračovat ve sledování*). Czech quotation marks „…“. Numbers: plural forms one / few / other (1 kanál, 2–4 kanály, 5+ kanálů; "many" is only for decimals); texts with several numbers or a number in a sentence use a colon instead ("Aktivní: 3"), so no form is wrong. No ending directly on a placeholder (`%@`) — rephrase instead.
+
+| English | Čeština | Not |
+|---|---|---|
+| Channel | Kanál | Stanice |
+| All Channels | Všechny kanály | |
+| Episode | Díl | Epizoda |
+| Season | Řada | Sezóna |
+| Series | Seriál(y) | Série |
+| Film / Movie | Film(y) | |
+| Watchlist | Seznam ke zhlédnutí | Watchlist |
+| Continue Watching | Pokračovat ve sledování | |
+| Recently Watched | Naposledy sledované | |
+| Up Next | Následuje (TV) / Další díl (series) | |
+| Library | Knihovna | Archiv (that is the catch-up archive) |
+| Source | Zdroj (playlist/účet) | Zdrojový kód |
+| Playlist | Playlist | Seznam skladeb |
+| Provider | Poskytovatel | Provider |
+| TV Guide | TV program | EPG (except in technical texts) |
+| Live TV | Živé vysílání | Live TV |
+| Catch-up | Zpětné zhlédnutí | Catch-up |
+| Archive (provider's) | Archiv | |
+| Start Over | Od začátku | |
+| Back to Live | Zpět na živé vysílání | |
+| Play | Přehrát | Hrát |
+| Resume | Pokračovat | |
+| Watched / Unwatched | Zhlédnuto / Nezhlédnuto | |
+| Favorites | Oblíbené | |
+| Settings | Nastavení | |
+| Playback | Přehrávání | |
+| Player | Přehrávač | Player |
+| Buffer | Vyrovnávací paměť | Buffer |
+| Stream | Stream | Proud |
+| Subtitles | Titulky | |
+| Audio (track) | Zvuk / Zvuková stopa | |
+| Picture Format | Formát obrazu | |
+| Zapping / switch channels | Přepínání kanálů | Zapping |
+| Match (with TMDB) | Přiřadit / Přiřazení | Spárovat |
+| Sync (Simkl, iCloud) | Synchronizovat / Synchronizace | |
+| Hidden / Hide | Skryté / Skrýt | |
+| Version (of a title) | Verze | |
+| Key (API key) | Klíč / API klíč | Key |
+| Backup | Záloha | Backup |
+| Credentials / Sign-in | Přihlašovací údaje / Přihlášení | Login |
+| Save | Uložit | |
+| Select (remote button) | Vybrat | OK |
+| Long press / Hold Select | podrž / podrž Vybrat | |
+| Home | Domů | |
+| Edit Info | Upravit informace | |
+| More Like This | Podobné | |
+| Coming soon | Již brzy | |
