@@ -26,6 +26,7 @@ body:
         - Danish (da)
         - Norwegian Bokmål (nb)
         - Finnish (fi)
+        - Greek (el)
         - Other (name it below)
     validations:
       required: true

@@ -756,3 +756,58 @@ Address: informal **sinä** in the imperative (*syötä*, *valitse*, *lähteesi*
 | Edit Info | Muokkaa tietoja | |
 | More Like This | Samankaltaisia | |
 | Coming soon | Tulossa pian | |
+
+## Greek (el)
+
+Address: polite plural (*εισαγάγετε*, *επιλέξτε*, *η πηγή σας*), as Apple does in Greek. Buttons and titles as nouns where Apple does so (*Αναπαραγωγή*, *Ακύρωση*, *Απόκρυψη*). Sentence case everywhere. Quotation marks «…». Greek question mark is `;`. Latin names and abbreviations stay Latin (*TMDB*, *Xtream Codes*, *PIN*); a Greek word after them takes the article instead of an ending (*το κλειδί TMDB*). No ending directly on a placeholder (`%@`). Plural forms one/other. Capitals drop the accents (*ΡΥΘΜΙΣΕΙΣ*); the system does this, so write titles in sentence case. Date and time come from the system format.
+
+| English | Ελληνικά | Not |
+|---|---|---|
+| Channel | Κανάλι | |
+| All Channels | Όλα τα κανάλια | |
+| Episode | Επεισόδιο | |
+| Season | Σεζόν | Κύκλος |
+| Series | Σειρά / Σειρές | |
+| Film / Movie | Ταινία / Ταινίες | |
+| Watchlist | Λίστα παρακολούθησης | Watchlist |
+| Continue Watching | Συνέχεια παρακολούθησης | |
+| Recently Watched | Είδατε πρόσφατα | |
+| Up Next | Επόμενο (TV) / Επόμενο επεισόδιο (series) | |
+| Library | Βιβλιοθήκη | Αρχείο (that is the catch-up archive) |
+| Source | Πηγή (λίστα/λογαριασμός) | Πηγαίος κώδικας |
+| Playlist | Λίστα αναπαραγωγής | Playlist |
+| Provider | Πάροχος | |
+| TV Guide | Οδηγός TV | EPG (except in technical texts) |
+| Live TV | Ζωντανή TV | Live TV |
+| Catch-up | Επαναπροβολή | Catch-up |
+| Archive (provider's) | Αρχείο | |
+| Start Over | Από την αρχή | |
+| Back to Live | Πίσω στο ζωντανό | |
+| Play | Αναπαραγωγή | Παίξε |
+| Resume | Συνέχεια | |
+| Watched / Unwatched | Προβλήθηκε / Δεν προβλήθηκε | |
+| Favorites | Αγαπημένα | |
+| Settings | Ρυθμίσεις | |
+| Playback | Αναπαραγωγή | |
+| Player | Πρόγραμμα αναπαραγωγής / Player (engine names) | |
+| Buffer | Buffer | Προσωρινή αποθήκευση (too long) |
+| Stream | Ροή | Stream |
+| Subtitles | Υπότιτλοι | |
+| Audio (track) | Ήχος / Κομμάτι ήχου | |
+| Picture Format | Μορφή εικόνας | |
+| Zapping / switch channels | Αλλαγή καναλιού | Zapping |
+| Match (with TMDB) | Αντιστοίχιση | Ταίριασμα |
+| Sync (Simkl, iCloud) | Συγχρονισμός | |
+| Hidden / Hide | Κρυφό / Απόκρυψη | |
+| Version (of a title) | Έκδοση | |
+| Key (API key) | Κλειδί / κλειδί API | |
+| Backup | Αντίγραφο ασφαλείας | Backup |
+| Credentials / Sign-in | Στοιχεία σύνδεσης / Σύνδεση | Login |
+| Save | Αποθήκευση | |
+| Select (remote button) | Επιλογή | OK |
+| Long press / Hold Select | παρατεταμένο πάτημα / κρατήστε πατημένο το Επιλογή | |
+| PIN | PIN | |
+| Home | Αρχική | |
+| Edit Info | Επεξεργασία στοιχείων | |
+| More Like This | Παρόμοια | |
+| Coming soon | Σύντομα | |
