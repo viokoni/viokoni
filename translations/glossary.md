@@ -646,3 +646,58 @@ Address: informal **du** (*indtast*, *prøv*, *din kilde*), as Apple does in Dan
 | Edit Info | Rediger info | |
 | More Like This | Lignende | |
 | Coming soon | Kommer snart | |
+
+## Norwegian Bokmål (nb)
+
+Address: informal **du** (*skriv inn*, *prøv*, *kilden din*), as Apple does in Norwegian. Sentence case everywhere, also in titles and buttons (*Fortsett å se*, not *Fortsett Å Se*). Quotation marks «…». *TV* in capitals, also in compounds (*TV-guide*, *Direkte-TV*); otherwise compounds as one word or with a hyphen after an abbreviation or a name (*TMDB-nøkkel*, *iCloud-bibliotek*); no ending directly on a placeholder (`%@`) — rephrase instead. Date and time come from the system format. The App Store locale is `no`.
+
+| English | Norsk bokmål | Not |
+|---|---|---|
+| Channel | Kanal | |
+| All Channels | Alle kanaler | |
+| Episode | Episode | Avsnitt (Danish/Swedish) |
+| Season | Sesong | Sæson |
+| Series | Serie(r) | |
+| Film / Movie | Film(er) | Movie |
+| Watchlist | Se senere (the list) | Watchlist |
+| Continue Watching | Fortsett å se | |
+| Recently Watched | Nylig sett | |
+| Up Next | Neste (TV) / Neste episode (series) | |
+| Library | Bibliotek | Arkiv (that is the catch-up archive) |
+| Source | Kilde (spilleliste/konto) | Kildekode |
+| Playlist | Spilleliste | Playliste |
+| Provider | Leverandør | Udbyder, Provider |
+| TV Guide | TV-guide | EPG (except in technical texts) |
+| Live TV | Direkte-TV | Live-TV |
+| Catch-up | Se i ettertid | Catch-up |
+| Archive (provider's) | Arkiv | |
+| Start Over | Start på nytt | Start forfra (Danish) |
+| Back to Live | Tilbake til direkte | |
+| Play | Spill av | Afspil, Spill (alone) |
+| Resume | Gjenoppta | |
+| Watched / Unwatched | Sett / Ikke sett | |
+| Favorites | Favoritter | |
+| Settings | Innstillinger | Indstillinger |
+| Playback | Avspilling | |
+| Player | Avspiller | Player |
+| Buffer | Buffer | |
+| Stream | Strøm | Stream |
+| Subtitles | Undertekster | Teksting (that is captions) |
+| Audio (track) | Lyd / Lydspor | |
+| Picture Format | Bildeformat | |
+| Zapping / switch channels | Bytte kanal | Zappe |
+| Match (with TMDB) | Match / Matche | |
+| Sync (Simkl, iCloud) | Synkroniser / Synkronisering | |
+| Hidden / Hide | Skjult / Skjul | |
+| Version (of a title) | Versjon | Version |
+| Key (API key) | Nøkkel / API-nøkkel | Nøgle |
+| Backup | Sikkerhetskopi | Backup |
+| Credentials / Sign-in | Påloggingsinformasjon / Logg på | Login |
+| Save | Lagre | Gem |
+| Select (remote button) | Velg | OK |
+| Long press / Hold Select | hold inne / hold inne Velg | |
+| PIN | PIN-kode | Pinkode |
+| Home | Hjem | |
+| Edit Info | Rediger info | |
+| More Like This | Lignende | |
+| Coming soon | Kommer snart | |

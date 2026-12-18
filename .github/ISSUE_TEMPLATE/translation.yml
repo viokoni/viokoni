@@ -24,6 +24,7 @@ body:
         - Swedish (sv)
         - Czech (cs)
         - Danish (da)
+        - Norwegian Bokmål (nb)
         - Other (name it below)
     validations:
       required: true
