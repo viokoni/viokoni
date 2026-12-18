@@ -1,6 +1,6 @@
 # Translations: de
 
-All texts of the app with their translation, by part of the app — 1213 of 1213 translated.
+All texts of the app with their translation, by part of the app — 1222 of 1222 translated.
 
 To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/new?template=translation.yml) or edit [`de.json`](de.json) — this table is generated from it. Fixed terms: [glossary](../glossary.md).
 
@@ -13,16 +13,16 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 - [Live TV and TV guide](#live-tv-and-tv-guide) (29)
 - [Player](#player) (53)
 - [Catch-up](#catch-up) (74)
-- [Movies and series](#movies-and-series) (160)
+- [Movies and series](#movies-and-series) (161)
 - [Search](#search) (14)
 - [Matching with TMDB](#matching-with-tmdb) (104)
 - [Settings: sources](#settings-sources) (103)
 - [Settings: playback and subtitles](#settings-playback-and-subtitles) (25)
 - [Settings: categories and PIN](#settings-categories-and-pin) (56)
-- [Settings: TMDB, Simkl and MDBList](#settings-tmdb-simkl-and-mdblist) (90)
+- [Settings: TMDB, Simkl and MDBList](#settings-tmdb-simkl-and-mdblist) (92)
 - [Settings: iCloud and backup](#settings-icloud-and-backup) (26)
 - [Manage in Browser](#manage-in-browser) (66)
-- [Settings: general and about](#settings-general-and-about) (222)
+- [Settings: general and about](#settings-general-and-about) (228)
 - [Other texts](#other-texts) (116)
 
 ## Welcome and setup
@@ -402,6 +402,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Same Show After All | Doch dieselbe Serie |
 | Season | Staffel |
 | Season ‹1› | Staffel ‹1› |
+| Season ‹1› Unwatched | Staffel ‹1› ungesehen |
 | Season ‹1› · ‹2› | Staffel ‹1› · ‹2› |
 | Selected | Ausgewählt |
 | Series | Serien |
@@ -784,6 +785,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | ‹1› watched episodes | ‹1› gesehene Folgen |
 | ‹1› watched movies | ‹1› gesehene Filme |
 | , also during live TV | , auch während Live-TV |
+| A title without a TMDB link on Simkl can't be matched. Choose the Simkl entry that links to TMDB instead. | Ein Titel ohne TMDB-Verknüpfung bei Simkl lässt sich nicht zuordnen. Wähle bei Simkl stattdessen den Eintrag, der mit TMDB verknüpft ist. |
 | All Matched | Alle zugeordnet |
 | and enter | und gib ein |
 | Approve on Simkl | Auf Simkl bestätigen |
@@ -814,6 +816,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | New Episodes | Neue Folgen |
 | No key | Kein Schlüssel |
 | No request since launch | Keine Anfrage seit dem Start |
+| No TMDB link on Simkl | Bei Simkl ohne TMDB-Verknüpfung |
 | None since launch | Keine seit dem Start |
 | Not connected | Nicht verbunden |
 | Not in Your Sources | Nicht in deinen Quellen |
@@ -998,6 +1001,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | App | App |
 | Appearance | Erscheinungsbild |
 | Apple's own player: only MP4 and HLS, no MKV. Uses the least power, good for AirPlay. | Apples eigener Player: nur MP4 und HLS, kein MKV. Braucht am wenigsten Strom, gut für AirPlay. |
+| As Dynamic, with a soft color behind overlapping titles. | Wie Dynamisch, mit einer sanften Farbe hinter überlappenden Titeln. |
 | Audio & Subtitles | Ton & Untertitel |
 | Audio Language | Tonsprache |
 | Blue | Blau |
@@ -1009,6 +1013,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Channels | Sender |
 | Channels hidden in the TV guide show up here. | Im TV-Guide ausgeblendete Sender erscheinen hier. |
 | Check and Save | Prüfen und sichern |
+| Classic | Klassisch |
 | Clear | Löschen |
 | Clear Recently Watched Channels | Zuletzt gesehene Sender löschen |
 | Clear the recently watched channels? | Zuletzt gesehene Sender löschen? |
@@ -1025,6 +1030,8 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Delete Watch History | Wiedergabeverlauf löschen |
 | Device Language (‹1›) | Gerätesprache (‹1›) |
 | Drag a row to move it. Empty rows don't show on Home. | Ziehe eine Reihe, um sie zu verschieben. Leere Reihen erscheinen nicht auf Home. |
+| Dynamic | Dynamisch |
+| Dynamic with Colors | Dynamisch mit Farben |
 | Element Size | Elementgröße |
 | Enter PIN to Manage Sources | PIN eingeben, um Quellen zu verwalten |
 | Enter the PIN to Reset the App | PIN eingeben, um die App zurückzusetzen |
@@ -1038,6 +1045,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | From the provider ‹1› · found automatically ‹2› · matched by you ‹3› | Vom Anbieter ‹1› · automatisch gefunden ‹2› · von dir zugeordnet ‹3› |
 | Green | Grün |
 | Guide (EPG grid, coming soon) | Guide (EPG-Raster, bald verfügbar) |
+| Guide Rows | Guide-Zeilen |
 | Hardware Decoding | Hardware-Dekodierung |
 | Hidden | Ausgeblendet |
 | Hidden Catch-up Titles | Ausgeblendete Catch-up-Titel |
@@ -1169,6 +1177,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | This cannot be undone. | Das lässt sich nicht rückgängig machen. |
 | titles have TMDB data | Titel haben TMDB-Daten |
 | Titles hidden on the catch-up page by long-press show up here. | Titel, die du auf der Catch-up-Seite per langem Drücken ausgeblendet hast, erscheinen hier. |
+| Titles in up to three lines; overlapping titles get their own box. | Titel in bis zu drei Zeilen; überlappende Titel bekommen einen eigenen Rahmen. |
 | TMDB could not be reached. | TMDB war nicht erreichbar. |
 | TMDB Data | TMDB-Daten |
 | TMDB Key | TMDB-Schlüssel |

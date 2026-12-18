@@ -430,3 +430,111 @@ Address: informal **ty** (as Apple does in Polish), lowercase "ty/twój" inside 
 | Edit Info | Edytuj informacje | |
 | Manage in Browser | Przez przeglądarkę (short, sidebar) | Zarządzaj w przeglądarce |
 | Coming soon | Wkrótce | |
+
+## Turkish (tr)
+
+Address: polite **siz** in instructions and possessives (*girin*, *deneyin*, *kaynağınız*), as Apple does in Turkish. Titles and buttons keep the capitalisation of the English text (*İzlemeye Devam Et*), running text is sentence case. Suffixes on names with an apostrophe (*TMDB'ye*, *Simkl'da*, *iCloud'a*); no suffix directly on a placeholder (`%@`) — rephrase instead. Mind İ/i and I/ı.
+
+| English | Türkçe | Not |
+|---|---|---|
+| Channel | Kanal | |
+| All Channels | Tüm Kanallar | |
+| Episode | Bölüm | Episod |
+| Season | Sezon | |
+| Series | Dizi(ler) | Seri |
+| Film / Movie | Film | |
+| Watchlist | İzleme Listesi | Watchlist |
+| Continue Watching | İzlemeye Devam Et | |
+| Recently Watched | Son İzlenenler | |
+| Up Next | Sıradaki (TV) / Sonraki Bölüm (series) | |
+| Library | Kitaplık | Arşiv (that is the catch-up archive) |
+| Source | Kaynak (playlist/hesap) | Kaynak kod |
+| Playlist | Oynatma listesi / Playlist (M3U) | |
+| Provider | Sağlayıcı | Provider |
+| TV Guide | TV Rehberi | EPG (except in technical texts) |
+| Live TV | Canlı TV | |
+| Catch-up | Geri İzle | Catch-up |
+| Archive (provider's) | Arşiv | |
+| Start Over | Baştan Başlat | |
+| Back to Live | Canlıya Dön | |
+| Play | Oynat | Çal |
+| Resume | Devam Et | |
+| Watched / Unwatched | İzlendi / İzlenmedi | |
+| Favorites | Favoriler | |
+| Settings | Ayarlar | |
+| Playback | Oynatma | |
+| Player | Oynatıcı | Player |
+| Buffer | Arabellek | Buffer |
+| Stream | Yayın | Akış |
+| Subtitles | Altyazılar | |
+| Audio (track) | Ses / Ses parçası | |
+| Picture Format | Görüntü Biçimi | |
+| Zapping / switch channels | Kanal değiştirme | |
+| Match (with TMDB) | Eşleştir / Eşleşme | |
+| Sync (Simkl, iCloud) | Eşzamanla / Eşzamanlama | Senkronize et |
+| Hidden / Hide | Gizli / Gizle | |
+| Version (of a title) | Sürüm | Versiyon |
+| Key (API key) | Anahtar / API anahtarı | Key |
+| Backup | Yedek / Yedekleme | Backup |
+| Credentials / Sign-in | Oturum bilgileri / Oturum açma | Login |
+| Save | Kaydet | |
+| Select (remote button) | Seç | OK |
+| Long press / Hold Select | uzun basın / Seç'i basılı tutun | |
+| Home | Ana Sayfa | Home |
+| Edit Info | Bilgileri Düzenle | |
+| More Like This | Benzer İçerikler | |
+| Coming soon | Yakında | |
+
+## Swedish (sv)
+
+Address: informal **du** (*ange*, *försök*, *din källa*), as Apple does in Swedish. Sentence case everywhere, also in titles and buttons (*Fortsätt titta*, not *Fortsätt Titta*). Quotation marks ”…” (the same mark on both sides). Compounds as one word or with a hyphen after an abbreviation or a name (*tv-guide*, *TMDB-nyckel*, *iCloud-bibliotek*); no ending directly on a placeholder (`%@`) — rephrase instead. Date and time come from the system format.
+
+| English | Svenska | Not |
+|---|---|---|
+| Channel | Kanal | |
+| All Channels | Alla kanaler | |
+| Episode | Avsnitt | Episod |
+| Season | Säsong | |
+| Series | Serie(r) | |
+| Film / Movie | Film(er) | Movie |
+| Watchlist | Bevakningslista | Watchlist |
+| Continue Watching | Fortsätt titta | |
+| Recently Watched | Nyligen sedda | |
+| Up Next | Härnäst (TV) / Nästa avsnitt (series) | |
+| Library | Bibliotek | Arkiv (that is the catch-up archive) |
+| Source | Källa (spellista/konto) | Källkod |
+| Playlist | Spellista | |
+| Provider | Leverantör | Provider |
+| TV Guide | Tv-guide | EPG (except in technical texts), TV-guide |
+| Live TV | Live-tv | Direkt-TV |
+| Catch-up | Se i efterhand | Catch-up |
+| Archive (provider's) | Arkiv | |
+| Start Over | Börja om | |
+| Back to Live | Tillbaka till live | |
+| Play | Spela upp | Spela (alone) |
+| Resume | Återuppta | |
+| Watched / Unwatched | Sedd / Osedd | |
+| Favorites | Favoriter | |
+| Settings | Inställningar | |
+| Playback | Uppspelning | |
+| Player | Spelare | Player |
+| Buffer | Buffert | |
+| Stream | Ström | Stream |
+| Subtitles | Undertexter | |
+| Audio (track) | Ljud / Ljudspår | |
+| Picture Format | Bildformat | |
+| Zapping / switch channels | Byta kanal | Zappa |
+| Match (with TMDB) | Matcha / Matchning | |
+| Sync (Simkl, iCloud) | Synka / Synkning | Synkronisera (too long in buttons) |
+| Hidden / Hide | Dold / Dölj | Gömd |
+| Version (of a title) | Version | |
+| Key (API key) | Nyckel / API-nyckel | Key |
+| Backup | Säkerhetskopia | Backup |
+| Credentials / Sign-in | Inloggningsuppgifter / Logga in | Login |
+| Save | Spara | |
+| Select (remote button) | Välj | OK |
+| Long press / Hold Select | håll ned / håll ned Välj | |
+| Home | Hem | |
+| Edit Info | Redigera info | |
+| More Like This | Liknande | |
+| Coming soon | Kommer snart | |

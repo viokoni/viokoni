@@ -1,6 +1,6 @@
 # Translations: nl
 
-All texts of the app with their translation, by part of the app — 1213 of 1213 translated.
+All texts of the app with their translation, by part of the app — 1222 of 1222 translated.
 
 To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/new?template=translation.yml) or edit [`nl.json`](nl.json) — this table is generated from it. Fixed terms: [glossary](../glossary.md).
 
@@ -13,16 +13,16 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 - [Live TV and TV guide](#live-tv-and-tv-guide) (29)
 - [Player](#player) (53)
 - [Catch-up](#catch-up) (74)
-- [Movies and series](#movies-and-series) (160)
+- [Movies and series](#movies-and-series) (161)
 - [Search](#search) (14)
 - [Matching with TMDB](#matching-with-tmdb) (104)
 - [Settings: sources](#settings-sources) (103)
 - [Settings: playback and subtitles](#settings-playback-and-subtitles) (25)
 - [Settings: categories and PIN](#settings-categories-and-pin) (56)
-- [Settings: TMDB, Simkl and MDBList](#settings-tmdb-simkl-and-mdblist) (90)
+- [Settings: TMDB, Simkl and MDBList](#settings-tmdb-simkl-and-mdblist) (92)
 - [Settings: iCloud and backup](#settings-icloud-and-backup) (26)
 - [Manage in Browser](#manage-in-browser) (66)
-- [Settings: general and about](#settings-general-and-about) (222)
+- [Settings: general and about](#settings-general-and-about) (228)
 - [Other texts](#other-texts) (116)
 
 ## Welcome and setup
@@ -402,6 +402,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Same Show After All | Toch dezelfde serie |
 | Season | Seizoen |
 | Season ‹1› | Seizoen ‹1› |
+| Season ‹1› Unwatched | Seizoen ‹1› niet gezien |
 | Season ‹1› · ‹2› | Seizoen ‹1› · ‹2› |
 | Selected | Geselecteerd |
 | Series | Serie |
@@ -784,6 +785,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | ‹1› watched episodes | ‹1› bekeken afleveringen |
 | ‹1› watched movies | ‹1› bekeken films |
 | , also during live TV | , ook tijdens live-tv |
+| A title without a TMDB link on Simkl can't be matched. Choose the Simkl entry that links to TMDB instead. | Een titel zonder TMDB-koppeling op Simkl kan niet worden gekoppeld. Kies op Simkl in plaats daarvan de vermelding die aan TMDB is gekoppeld. |
 | All Matched | Alles gekoppeld |
 | and enter | en voer in |
 | Approve on Simkl | Keur goed op Simkl |
@@ -814,6 +816,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | New Episodes | Nieuwe afleveringen |
 | No key | Geen sleutel |
 | No request since launch | Geen verzoek sinds het starten |
+| No TMDB link on Simkl | Geen TMDB-koppeling op Simkl |
 | None since launch | Geen sinds het starten |
 | Not connected | Niet verbonden |
 | Not in Your Sources | Niet in je bronnen |
@@ -998,6 +1001,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | App | App |
 | Appearance | Weergave |
 | Apple's own player: only MP4 and HLS, no MKV. Uses the least power, good for AirPlay. | De eigen speler van Apple: alleen MP4 en HLS, geen MKV. Verbruikt de minste stroom, goed voor AirPlay. |
+| As Dynamic, with a soft color behind overlapping titles. | Zoals Dynamisch, met een zachte kleur achter overlappende titels. |
 | Audio & Subtitles | Audio en ondertiteling |
 | Audio Language | Audiotaal |
 | Blue | Blauw |
@@ -1009,6 +1013,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Channels | Zenders |
 | Channels hidden in the TV guide show up here. | Zenders die je in de tv-gids hebt verborgen, staan hier. |
 | Check and Save | Controleer en bewaar |
+| Classic | Klassiek |
 | Clear | Wis |
 | Clear Recently Watched Channels | Wis recent bekeken zenders |
 | Clear the recently watched channels? | Recent bekeken zenders wissen? |
@@ -1025,6 +1030,8 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | Delete Watch History | Verwijder kijkgeschiedenis |
 | Device Language (‹1›) | Apparaattaal (‹1›) |
 | Drag a row to move it. Empty rows don't show on Home. | Sleep een rij om hem te verplaatsen. Lege rijen verschijnen niet op Home. |
+| Dynamic | Dynamisch |
+| Dynamic with Colors | Dynamisch met kleuren |
 | Element Size | Grootte van elementen |
 | Enter PIN to Manage Sources | Voer pincode in om bronnen te beheren |
 | Enter the PIN to Reset the App | Voer de pincode in om de app opnieuw in te stellen |
@@ -1038,6 +1045,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | From the provider ‹1› · found automatically ‹2› · matched by you ‹3› | Van de provider ‹1› · automatisch gevonden ‹2› · door jou gekoppeld ‹3› |
 | Green | Groen |
 | Guide (EPG grid, coming soon) | Gids (EPG-raster, binnenkort) |
+| Guide Rows | Gidsregels |
 | Hardware Decoding | Hardwaredecodering |
 | Hidden | Verborgen |
 | Hidden Catch-up Titles | Verborgen titels bij Terugkijken |
@@ -1169,6 +1177,7 @@ To suggest a change, [open an issue](https://github.com/viokoni/viokoni/issues/n
 | This cannot be undone. | Dit kan niet ongedaan worden gemaakt. |
 | titles have TMDB data | titels hebben TMDB-gegevens |
 | Titles hidden on the catch-up page by long-press show up here. | Titels die je op de pagina Terugkijken met lang drukken hebt verborgen, staan hier. |
+| Titles in up to three lines; overlapping titles get their own box. | Titels in maximaal drie regels; overlappende titels krijgen een eigen kader. |
 | TMDB could not be reached. | TMDB is niet bereikbaar. |
 | TMDB Data | TMDB-gegevens |
 | TMDB Key | TMDB-sleutel |

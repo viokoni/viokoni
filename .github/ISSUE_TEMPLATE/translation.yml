@@ -20,6 +20,8 @@ body:
         - Portuguese, Portugal (pt-PT)
         - Dutch (nl)
         - Polish (pl)
+        - Turkish (tr)
+        - Swedish (sv)
         - Other (name it below)
     validations:
       required: true

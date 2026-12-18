@@ -2,7 +2,7 @@
 
 The app's English texts and their translations. Anyone can suggest a better wording or a new language.
 
-**Just reading?** [`languages/de.md`](languages/de.md) (German), [`languages/fr.md`](languages/fr.md) (French), [`languages/es.md`](languages/es.md) (Spanish), [`languages/it.md`](languages/it.md) (Italian), [`languages/pt-BR.md`](languages/pt-BR.md) (Brazilian Portuguese), [`languages/pt-PT.md`](languages/pt-PT.md) (European Portuguese), [`languages/nl.md`](languages/nl.md) (Dutch) and [`languages/pl.md`](languages/pl.md) (Polish) show all texts as a table, grouped by part of the app. The [glossary](glossary.md) lists the fixed terms.
+**Just reading?** [`languages/de.md`](languages/de.md) (German), [`languages/fr.md`](languages/fr.md) (French), [`languages/es.md`](languages/es.md) (Spanish), [`languages/it.md`](languages/it.md) (Italian), [`languages/pt-BR.md`](languages/pt-BR.md) (Brazilian Portuguese), [`languages/pt-PT.md`](languages/pt-PT.md) (European Portuguese), [`languages/nl.md`](languages/nl.md) (Dutch), [`languages/pl.md`](languages/pl.md) (Polish), [`languages/tr.md`](languages/tr.md) (Turkish) and [`languages/sv.md`](languages/sv.md) (Swedish) show all texts as a table, grouped by part of the app. The [glossary](glossary.md) lists the fixed terms.
 
 ## Found a bad translation?
 
@@ -10,7 +10,7 @@ The app's English texts and their translations. Anyone can suggest a better word
 
 ## Want to fix it yourself?
 
-1. Open the file of your language in [`languages/`](languages), e.g. [`languages/de.json`](languages/de.json), [`languages/fr.json`](languages/fr.json), [`languages/es.json`](languages/es.json), [`languages/it.json`](languages/it.json), [`languages/pt-BR.json`](languages/pt-BR.json), [`languages/pt-PT.json`](languages/pt-PT.json), [`languages/nl.json`](languages/nl.json) or [`languages/pl.json`](languages/pl.json).
+1. Open the file of your language in [`languages/`](languages), e.g. [`languages/de.json`](languages/de.json), [`languages/fr.json`](languages/fr.json), [`languages/es.json`](languages/es.json), [`languages/it.json`](languages/it.json), [`languages/pt-BR.json`](languages/pt-BR.json), [`languages/pt-PT.json`](languages/pt-PT.json), [`languages/nl.json`](languages/nl.json), [`languages/pl.json`](languages/pl.json), [`languages/tr.json`](languages/tr.json) or [`languages/sv.json`](languages/sv.json).
 2. Each line is `"English text" : "translation"`. Change only the right-hand side. An empty `""` means "not translated yet" (the app then shows English). Texts with a number in Polish have plural forms in the app; the file shows the form for 5 and more, so describe changes to those in an issue.
 3. Open a pull request.
 
@@ -56,6 +56,14 @@ Een slechte vertaling gevonden? Meld het via een [issue](https://github.com/viok
 
 Encontrou uma tradução pouco feliz? Avise-nos através de uma [issue](https://github.com/viokoni/viokoni/issues/new?template=translation.yml), de preferência com uma captura de ecrã e o sítio na app. Todos os textos podem ser lidos em [`languages/pt-PT.md`](languages/pt-PT.md) e os termos fixos no [glossário](glossary.md). Para corrigir: [`languages/pt-PT.json`](languages/pt-PT.json) através de um pull request; altere só a parte da direita e mantenha marcadores como `%@` e `%lld`.
 
+## Türkçe
+
+Kötü bir çeviri mi buldunuz? Bir [issue](https://github.com/viokoni/viokoni/issues/new?template=translation.yml) ile bildirin, mümkünse bir ekran görüntüsü ve uygulamadaki yeriyle. Tüm metinler [`languages/tr.md`](languages/tr.md) dosyasında okunabilir, sabit terimler [sözlükte](glossary.md). Kendiniz düzeltmek için: [`languages/tr.json`](languages/tr.json) dosyasında bir pull request açın; yalnızca sağ tarafı değiştirin ve `%@`, `%lld` gibi yer tutucuları koruyun.
+
 ## Deutsch
 
 Eine schlechte Übersetzung meldest du über ein [Issue](https://github.com/viokoni/viokoni/issues/new?template=translation.yml), am besten mit Screenshot und der Stelle in der App. Zum Lesen gibt es alle Texte als Tabelle in [`languages/de.md`](languages/de.md), die festen Begriffe im [Glossar](glossary.md). Selbst korrigieren kannst du sie in [`languages/de.json`](languages/de.json) per Pull Request: nur die rechte Seite ändern, Platzhalter wie `%@` und `%lld` behalten.
+
+## Svenska
+
+Har du hittat en dålig översättning? Rapportera den i ett [issue](https://github.com/viokoni/viokoni/issues/new?template=translation.yml), gärna med en skärmbild och var i appen texten finns. Alla texter går att läsa i [`languages/sv.md`](languages/sv.md), de fasta termerna finns i [ordlistan](glossary.md). Vill du rätta själv: öppna en pull request för [`languages/sv.json`](languages/sv.json); ändra bara högersidan och behåll platshållare som `%@` och `%lld`.
