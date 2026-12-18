@@ -592,3 +592,57 @@ Address: informal **ty** (*zadej*, *zkus*, *tvůj zdroj*), as Apple does in Czec
 | Edit Info | Upravit informace | |
 | More Like This | Podobné | |
 | Coming soon | Již brzy | |
+
+## Danish (da)
+
+Address: informal **du** (*indtast*, *prøv*, *din kilde*), as Apple does in Danish. Sentence case everywhere, also in titles and buttons (*Fortsæt med at se*, not *Fortsæt Med At Se*). Quotation marks »…«. Compounds as one word or with a hyphen after an abbreviation or a name (*tv-guide*, *TMDB-nøgle*, *iCloud-bibliotek*); no ending directly on a placeholder (`%@`) — rephrase instead. Date and time come from the system format.
+
+| English | Dansk | Not |
+|---|---|---|
+| Channel | Kanal | |
+| All Channels | Alle kanaler | |
+| Episode | Afsnit | Episode |
+| Season | Sæson | |
+| Series | Serie(r) | |
+| Film / Movie | Film | Movie |
+| Watchlist | Se senere (the list) | Watchlist |
+| Continue Watching | Fortsæt med at se | |
+| Recently Watched | Set for nylig | |
+| Up Next | Næste (TV) / Næste afsnit (series) | |
+| Library | Bibliotek | Arkiv (that is the catch-up archive) |
+| Source | Kilde (playliste/konto) | Kildekode |
+| Playlist | Playliste | Spilleliste |
+| Provider | Udbyder | Provider |
+| TV Guide | Tv-guide | EPG (except in technical texts), TV-guide |
+| Live TV | Live-tv | Direkte tv |
+| Catch-up | Se bagud | Catch-up |
+| Archive (provider's) | Arkiv | |
+| Start Over | Start forfra | |
+| Back to Live | Tilbage til live | |
+| Play | Afspil | Spil |
+| Resume | Genoptag | |
+| Watched / Unwatched | Set / Ikke set | |
+| Favorites | Favoritter | |
+| Settings | Indstillinger | |
+| Playback | Afspilning | |
+| Player | Afspiller | Player |
+| Buffer | Buffer | |
+| Stream | Stream | Strøm |
+| Subtitles | Undertekster | |
+| Audio (track) | Lyd / Lydspor | |
+| Picture Format | Billedformat | |
+| Zapping / switch channels | Skifte kanal | Zappe |
+| Match (with TMDB) | Match / Matche | |
+| Sync (Simkl, iCloud) | Synk / Synkronisering | |
+| Hidden / Hide | Skjult / Skjul | |
+| Version (of a title) | Version | |
+| Key (API key) | Nøgle / API-nøgle | Key |
+| Backup | Sikkerhedskopi | Backup |
+| Credentials / Sign-in | Loginoplysninger / Log ind | |
+| Save | Gem | |
+| Select (remote button) | Vælg | OK |
+| Long press / Hold Select | hold nede / hold Vælg nede | |
+| Home | Hjem | |
+| Edit Info | Rediger info | |
+| More Like This | Lignende | |
+| Coming soon | Kommer snart | |

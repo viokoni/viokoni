@@ -23,6 +23,7 @@ body:
         - Turkish (tr)
         - Swedish (sv)
         - Czech (cs)
+        - Danish (da)
         - Other (name it below)
     validations:
       required: true
